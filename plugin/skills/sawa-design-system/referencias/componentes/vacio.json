@@ -1,0 +1,57 @@
+{
+ "nombre": "Vacío",
+ "grupo": "Avisos",
+ "funcion": "vacio",
+ "resumen": "Explica por qué no hay nada que mostrar y ofrece un paso.",
+ "pantallas": [
+  "Catálogo sin resultados"
+ ],
+ "usar": [
+  "Cuando una búsqueda o un filtro no trae resultados.",
+  "Cuando la persona todavía no tiene canjes, avisos o direcciones.",
+  "Cuando algo no se pudo cargar."
+ ],
+ "evitar": [
+  "Dejar la pantalla en blanco.",
+  "«Aún no tienes…»: invita a hacer algo."
+ ],
+ "propiedades": {
+  "titulo": {
+   "descripcion": "Qué pasa, en una frase.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Una explicación breve.",
+   "tipo": "texto",
+   "porDefecto": "sin texto"
+  },
+  "accion": {
+   "descripcion": "El paso que sigue.",
+   "tipo": "texto",
+   "porDefecto": "sin acción"
+  }
+ },
+ "estados": [
+  "Sin resultados: Título y acción.",
+  "Primera vez: Agrega una frase que invita.",
+  "Sin movimientos, notificaciones o direcciones: Dice qué hay y, si se puede hacer algo, lo ofrece.",
+  "No se pudo cargar: Dice qué pasó y permite intentar de nuevo."
+ ],
+ "medidas": {
+  "Relleno": "24 px arriba y abajo",
+  "Título": "Familjen Grotesk, 16 px",
+  "Texto": "Lato, 16 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El título es un encabezado: ajusta su nivel según la pantalla."
+ ],
+ "html": "<div class=\"sw-vacio\"><h3>No encontramos premios con ese filtro</h3><button type=\"button\" class=\"sw-boton-texto\"><span>Ver todo el catálogo</span></button></div>"
+}

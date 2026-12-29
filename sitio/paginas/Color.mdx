@@ -1,0 +1,53 @@
+import { Colores, Contrastes, Degradados } from '../bloques.jsx';
+
+# Color
+
+Mucho blanco, azul para actuar y durazno para celebrar. Cada color tiene un valor para modo claro (izquierda) y otro para modo oscuro (derecha). Usa siempre el nombre, nunca el código suelto: así el modo oscuro y los colores del cliente cambian solos.
+
+## Acción
+Todo lo que se puede tocar o está elegido.
+<Colores nombres={['accion', 'sobre-accion', 'accion-texto', 'accion-borde']} />
+
+## Texto
+Tres niveles: principal, descripción y dato secundario.
+<Colores nombres={['texto', 'texto-medio', 'texto-suave']} />
+
+## Naranja y durazno
+Para avance, logros y descuentos. Nunca en áreas grandes. Para escribir, usa solo `naranja-texto`.
+<Colores nombres={['naranja-claro', 'naranja-fuerte', 'naranja-texto', 'contador-fondo']} />
+
+## Alertas
+Verde para listo, rojo para problemas, amarillo para advertencias y celeste para informar. Siempre con ícono y texto. No cambian con el cliente.
+<Colores nombres={['alerta-listo', 'alerta-listo-icono', 'alerta-problema', 'alerta-problema-icono', 'alerta-advertencia', 'alerta-advertencia-icono', 'alerta-informacion', 'alerta-informacion-icono']} />
+
+## Fondos
+<Colores nombres={['pagina', 'superficie', 'superficie-suave', 'superficie-calida', 'foto-producto', 'banner-fondo', 'velo']} />
+
+## Celestes
+Destacan sin pedir una acción.
+<Colores nombres={['celeste-suave', 'celeste-fuerte', 'segmento-fondo']} />
+
+## Bordes y líneas
+<Colores nombres={['linea', 'borde-control', 'borde-campo', 'borde-punto', 'linea-base']} />
+
+## Avance
+<Colores nombres={['barra-pista', 'barra-otros', 'paso-pendiente']} />
+
+## Estados
+Se explican en la página Estados.
+<Colores nombres={['accion-encima', 'accion-presionado', 'enlace-encima', 'foco', 'inactivo-fondo', 'inactivo-texto', 'error']} />
+
+## Menú celular
+<Colores nombres={['menu-celular', 'menu-celular-activo', 'menu-celular-texto']} />
+
+## Medalla
+<Colores nombres={['medalla']} />
+
+## Qué texto va sobre qué fondo
+Un texto se lee bien desde 4,5 a 1.
+<Contrastes pares={[['texto', 'superficie'], ['texto-medio', 'superficie'], ['texto-suave', 'superficie'], ['texto-suave', 'superficie-calida'], ['accion-texto', 'superficie'], ['accion-texto', 'celeste-suave'], ['sobre-accion', 'accion'], ['naranja-texto', 'superficie'], ['texto', 'alerta-problema'], ['alerta-listo-icono', 'alerta-listo'], ['alerta-problema-icono', 'alerta-problema'], ['alerta-advertencia-icono', 'alerta-advertencia'], ['sobre-accion', 'accion-encima'], ['sobre-accion', 'accion-presionado'], ['inactivo-texto', 'inactivo-fondo'], ['error', 'superficie'], ['naranja-claro', 'superficie']]} />
+
+El último par muestra por qué `naranja-claro` no se usa para escribir en modo claro.
+
+## Degradados
+<Degradados />

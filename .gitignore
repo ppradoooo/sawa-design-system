@@ -1,0 +1,6 @@
+node_modules
+dist
+sitio-listo
+*.log
+.DS_Store
+sistema-claude

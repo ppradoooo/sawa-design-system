@@ -1,0 +1,49 @@
+{
+  "name": "@sawa/design-system",
+  "version": "1.0.0",
+  "description": "Design system de la plataforma de incentivos de Sawa",
+  "private": true,
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./estilos.css": "./dist/estilos.css",
+    "./tokens.css": "./dist/tokens.css",
+    "./tokens.json": "./dist/tokens.json"
+  },
+  "sideEffects": [
+    "*.css",
+    "./sitio/**"
+  ],
+  "scripts": {
+    "tokens": "node scripts/tokens.mjs",
+    "sitio": "npm run ia && vite -c vite.sitio.config.ts",
+    "sitio:construir": "npm run ia && vite build -c vite.sitio.config.ts",
+    "tipos": "tsc --noEmit",
+    "build": "npm run tokens && vite build && tsc -p tsconfig.build.json && node scripts/copiar.mjs",
+    "probar": "node scripts/probar-marca.mjs",
+    "ia": "npm run tokens && node scripts/ia.mjs",
+    "revisar": "npm run version:revisar && npm run tokens && npm run tipos && npm run build && npm run probar && npm run sitio:construir",
+    "cambio": "node scripts/cambio.mjs",
+    "version:revisar": "node scripts/version.mjs"
+  },
+  "devDependencies": {
+    "@mdx-js/rollup": "^3.1.1",
+    "@types/node": "^26.6.12",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/familjen-grotesk": "^6.0.1",
+    "@fontsource/lato": "^6.0.1"
+  }
+}

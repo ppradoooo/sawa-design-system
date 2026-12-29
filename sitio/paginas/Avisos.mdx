@@ -1,0 +1,23 @@
+import { Tabla } from '../bloques.jsx';
+
+# Avisos: cuál usar
+
+Elige según lo que la persona necesita saber y cuánto debe durar.
+
+<Tabla columnas={['Si necesitas…', 'Usa', 'Cuánto dura']} filas={[
+  ['Contar algo que pasó mientras no estaba', <strong>Notificación</strong>, 'Queda guardada en su lista'],
+  ['Mostrar los últimos avisos desde el menú', <strong>Panel de notificaciones</strong>, 'Hasta que lo cierra'],
+  ['Decir cuántos avisos hay sin leer', <strong>Contador</strong>, 'Hasta que los lee'],
+  ['Explicar algo importante en esta página', <strong>Alerta</strong>, 'Hasta que se resuelve o la cierra'],
+  ['Confirmar una acción chica', <strong>Mensaje breve</strong>, '3,2 segundos; 8 si tiene acción'],
+  ['Señalar un dato mal escrito', <strong>Error del campo de texto</strong>, 'Hasta que lo corrige'],
+  ['Pedir confirmación antes de gastar puntos', <strong>Confirmar canje</strong>, 'Hasta que decide'],
+  ['Celebrar un logro', <strong>Celebración</strong>, 'Hasta que la cierra'],
+  ['Avisar que un premio se agotó al canjearlo', <strong>Premio agotado</strong>, 'Hasta que elige qué hacer'],
+  ['Decir que no hay nada que mostrar', <strong>Vacío</strong>, 'Mientras siga vacío'],
+]} />
+
+## Reglas
+- **Uno a la vez:** no muestres una alerta y un mensaje breve por lo mismo.
+- **Problemas:** sin humor. Di qué pasó, qué se resolvió y qué puede hacer.
+- **Color:** verde para listo, rojo para problemas, amarillo para advertencias y celeste para informar. Siempre con ícono y texto.

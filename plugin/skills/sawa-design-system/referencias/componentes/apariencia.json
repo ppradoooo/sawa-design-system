@@ -1,0 +1,66 @@
+{
+ "nombre": "Selector de apariencia",
+ "grupo": "Base",
+ "funcion": "apariencia",
+ "resumen": "Cambia entre modo claro, oscuro o el del equipo.",
+ "pantallas": [
+  "Mis datos"
+ ],
+ "usar": [
+  "En el perfil, una sola vez."
+ ],
+ "evitar": [
+  "Para otras decisiones: usa filtros o el selector de dos opciones."
+ ],
+ "propiedades": {
+  "etiqueta": {
+   "descripcion": "Nombre del grupo para lectores de pantalla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "opciones": {
+   "descripcion": "Textos de cada opción.",
+   "tipo": "datos",
+   "forma": "lista de textos",
+   "obligatoria": true
+  },
+  "elegida": {
+   "descripcion": "Posición de la opción elegida, desde 0.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 2,
+   "porDefecto": "0"
+  }
+ },
+ "estados": [
+  "Elegida: Fondo azul y texto blanco.",
+  "Sin elegir: Se puede tocar.",
+  "Con el cursor encima: Cambia el fondo o el color del texto.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Presionado: Un tono más fuerte que con el cursor encima.",
+  "Deshabilitado: Fondo gris y texto suave. No se puede tocar."
+ ],
+ "medidas": {
+  "Alto": "44 px",
+  "Espacio": "8 px",
+  "Radio": "8 px",
+  "Letra": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "superficie",
+  "borde-control",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Cada opción informa si está elegida con `aria-pressed`.",
+  "Al elegir se envía el evento `sw-cambio` con el texto de la opción."
+ ],
+ "html": "<div class=\"sw-apariencia\" role=\"group\" aria-label=\"Selector de apariencia\" data-sw=\"elegir\"><button type=\"button\" aria-pressed=\"true\">Claro</button><button type=\"button\" aria-pressed=\"false\">Oscuro</button><button type=\"button\" aria-pressed=\"false\">Automático</button></div>"
+}

@@ -1,0 +1,43 @@
+{
+ "nombre": "Código",
+ "grupo": "Base",
+ "funcion": "codigo",
+ "resumen": "Muestra los seis números del código de ingreso.",
+ "pantallas": [
+  "Código"
+ ],
+ "usar": [
+  "Al entrar, después de pedir el correo o el celular."
+ ],
+ "evitar": [
+  "Usarlo como campo: por ahora solo muestra números."
+ ],
+ "propiedades": {
+  "numeros": {
+   "descripcion": "Los números ya escritos, hasta seis.",
+   "tipo": "texto",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Completo: Seis números.",
+  "Incompleto: Las casillas que faltan quedan vacías.",
+  "Escribiendo: Falta diseñarlo. (por hacer)",
+  "Código equivocado: Falta diseñarlo. (por hacer)"
+ ],
+ "medidas": {
+  "Alto de la casilla": "64 px",
+  "Espacio": "8 px",
+  "Radio": "8 px",
+  "Letra": "Lato en negrita, 24 px"
+ },
+ "colores": [
+  "texto",
+  "borde-control"
+ ],
+ "accesibilidad": [
+  "Se lee como un solo grupo.",
+  "Falta construir la escritura y el pegado del código."
+ ],
+ "html": "<div class=\"sw-codigo\" role=\"img\" aria-label=\"Código de seis números\"><span>4</span><span>8</span><span>2</span><span>9</span><span>1</span><span>3</span></div>"
+}

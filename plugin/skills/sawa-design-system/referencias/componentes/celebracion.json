@@ -1,0 +1,90 @@
+{
+ "nombre": "Celebración",
+ "grupo": "Ventanas",
+ "funcion": "celebracion",
+ "resumen": "Celebra un logro importante.",
+ "pantallas": [
+  "Cumplió un desafío",
+  "Le alcanza un elegido",
+  "Llegó su premio"
+ ],
+ "usar": [
+  "Una sola vez por logro."
+ ],
+ "evitar": [
+  "Más de una celebración seguida.",
+  "Para avisos comunes: ahí va una notificación."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Único. Sirve para abrirla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "destacado": {
+   "descripcion": "Primera línea, en negrita.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "titulo": {
+   "descripcion": "Segunda línea.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Qué logró y qué sigue.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "puntos": {
+   "descripcion": "Cifra grande.",
+   "tipo": "número",
+   "porDefecto": "sin cifra"
+  },
+  "foto": {
+   "descripcion": "Foto del premio, si no hay cifra.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "porDefecto": "sin foto"
+  },
+  "accion": {
+   "descripcion": "Botón principal.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "salida": {
+   "descripcion": "Enlace para cerrar.",
+   "tipo": "texto",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Con puntos: Cifra grande.",
+  "Con premio: Foto del premio.",
+  "Confeti que cae: Falta construirlo. (por hacer)"
+ ],
+ "medidas": {
+  "Ancho": "500 px; todo el ancho en celular",
+  "Cabecera": "190 px; 170 en celular",
+  "Radio": "14 px; en celular, solo arriba",
+  "Cifra": "Familjen Grotesk en negrita, 92 px",
+  "Título": "Familjen Grotesk, 32 px; 28 en celular"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "superficie",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa `dialog`: el teclado queda dentro y se cierra con Escape.",
+  "Se abre con `abrirVentana(id)`."
+ ],
+ "html": "<dialog class=\"sw-ventana sw-ventana--celebracion\" id=\"v-desafio\" aria-labelledby=\"v-desafio-t\"><div class=\"sw-celebra\"><i style=\"left:8%;top:20%;background:#F5A463;transform:rotate(20deg)\" class=\"redondo\"></i><i style=\"left:17%;top:62%;background:#FFCDA2;transform:rotate(-30deg)\"></i><i style=\"left:24%;top:14%;background:#8DB7DB;transform:rotate(50deg)\"></i><i style=\"left:12%;top:86%;background:#BDB1E6;transform:rotate(10deg)\" class=\"redondo\"></i><i style=\"left:30%;top:76%;background:#F5A463;transform:rotate(-60deg)\"></i><i style=\"left:35%;top:30%;background:#F5A463;transform:rotate(15deg)\"></i><i style=\"left:66%;top:18%;background:#FFCDA2;transform:rotate(-20deg)\" class=\"redondo\"></i><i style=\"left:72%;top:70%;background:#8DB7DB;transform:rotate(40deg)\"></i><i style=\"left:78%;top:34%;background:#BDB1E6;transform:rotate(70deg)\"></i><i style=\"left:86%;top:12%;background:#F5A463;transform:rotate(-35deg)\" class=\"redondo\"></i><i style=\"left:90%;top:58%;background:#F5A463;transform:rotate(25deg)\"></i><i style=\"left:82%;top:88%;background:#FFCDA2;transform:rotate(-50deg)\"></i><div class=\"sw-celebra__centro\"><strong>+250</strong><span>puntos</span></div></div><h2 id=\"v-desafio-t\"><strong>¡Felicidades!</strong><br>Cumpliste tu desafío</h2><p>Activaste 7 clientes. Tus puntos pasan a revisión y se cargan los primeros días hábiles de enero.</p><button type=\"button\" class=\"sw-boton sw-boton--principal sw-boton--grande sw-boton--ancho\">Ver mi desafío</button><span data-sw=\"cerrar\"><button type=\"button\" class=\"sw-boton-texto\"><span>Seguir en Inicio</span></button></span></dialog>"
+}

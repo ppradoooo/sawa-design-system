@@ -1,0 +1,35 @@
+import { Fotos, Ilustraciones, ListaDe } from '../bloques.jsx';
+import tokens from '../../src/tokens/tokens.json';
+
+# Fotos e ilustración
+
+**Los premios van siempre con foto real.** Las ilustraciones son para otros fines: logros, escenas y celebraciones.
+
+## Foto de ambiente
+El premio en su lugar de uso o sobre un fondo liso claro. Llena el cuadro. Va en la tarjeta de producto y en Confirmar.
+<Fotos lista={[['hervidor', 'Hervidor'], ['bateria', 'Batería portátil'], ['audifonos', 'Audífonos'], ['cooler', 'Cooler de 20 litros'], ['freidora', 'Freidora de aire']]} />
+
+## Foto recortada
+El premio solo, completo y sin fondo. Va en premios elegidos, Favoritos y celebración. También en la tarjeta, cuando no hay foto de ambiente.
+<Fotos lista={[['hervidor-recortada', 'Hervidor'], ['bateria-recortada', 'Batería portátil'], ['audifonos-recortada', 'Audífonos'], ['cooler-recortada', 'Cooler de 20 litros'], ['robot-de-cocina-recortada', 'Robot de cocina'], ['freidora-recortada', 'Freidora de aire']]} />
+
+## Foto de banner
+El premio a la derecha y la izquierda libre para el texto.
+<Fotos ancha lista={[['hervidor-banner', 'Web: 1480 x 420 px']]} />
+<Fotos lista={[['hervidor-banner-celular', 'Celular: 700 x 488 px']]} />
+
+## Reglas de las fotos
+<ListaDe datos={tokens.ilustracion.fotografia} />
+
+Las fotos de esta página son ejemplos. No vienen dentro de los componentes: cada cliente entrega las suyas.
+
+## Medallas
+<Ilustraciones />
+<ListaDe datos={tokens.ilustracion.familias.medalla} />
+
+## Escenas
+Para banners y publicaciones sin foto, nunca para un premio.
+<ListaDe datos={tokens.ilustracion.familias.escena} />
+
+## Evita
+<ul>{tokens.ilustracion.evitar.map((t) => <li key={t}>{t}</li>)}</ul>

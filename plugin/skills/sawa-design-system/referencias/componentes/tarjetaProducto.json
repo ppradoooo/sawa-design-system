@@ -1,0 +1,118 @@
+{
+ "nombre": "Tarjeta de producto",
+ "grupo": "Premios",
+ "funcion": "tarjetaProducto",
+ "resumen": "Muestra un premio del catálogo y qué tan cerca está.",
+ "pantallas": [
+  "Inicio",
+  "Catálogo",
+  "Detalle de venta"
+ ],
+ "usar": [
+  "En grillas: 4 por fila en Inicio, 5 en Catálogo y 2 en celular.",
+  "Con el botón Canjear solo si los puntos alcanzan.",
+  "Siempre con una foto real del premio."
+ ],
+ "evitar": [
+  "Usar un dibujo o un ícono en lugar de la foto.",
+  "Escribir «no te alcanza» o «te faltan».",
+  "Mostrar el botón y el estado a la vez."
+ ],
+ "propiedades": {
+  "nombre": {
+   "descripcion": "Nombre del premio. Se corta si no cabe.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "categoria": {
+   "descripcion": "Categoría.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "puntos": {
+   "descripcion": "Cuánto cuesta.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "puntosAntes": {
+   "descripcion": "Precio anterior. En tarjetas angostas no se ve.",
+   "tipo": "número",
+   "porDefecto": "sin precio anterior"
+  },
+  "descuento": {
+   "descripcion": "Porcentaje de oferta.",
+   "tipo": "número",
+   "porDefecto": "sin oferta"
+  },
+  "nota": {
+   "descripcion": "Evaluación. Sin nota dice «Nuevo».",
+   "tipo": "texto",
+   "porDefecto": "Nuevo"
+  },
+  "avance": {
+   "descripcion": "De 0 a 100.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 100,
+   "obligatoria": true
+  },
+  "favorito": {
+   "descripcion": "Si está guardado.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "estado": {
+   "descripcion": "Texto en vez del botón: «Falta poco», «A un desafío» o «Llevas 547».",
+   "tipo": "texto",
+   "porDefecto": "muestra Canjear"
+  },
+  "foto": {
+   "descripcion": "Foto real del premio, nunca un dibujo. Con `recortada` se ve completo y con aire alrededor.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Puede canjear: Barra llena y botón.",
+  "En camino: Barra parcial y un texto.",
+  "En oferta: Descuento y precio anterior.",
+  "Favorito: Corazón naranja relleno.",
+  "Con el cursor encima: Aparece una sombra.",
+  "Sin foto: El premio no se publica hasta tenerla.",
+  "Agotado: Al confirmar abre la ventana Premio agotado.",
+  "Cargando: Usa el componente Cargando, forma tarjeta."
+ ],
+ "medidas": {
+  "Relleno": "8 px",
+  "Radio": "14 px; 10 en la foto",
+  "Foto": "Alto de 86% del ancho, ajustado al número par más cercano",
+  "Corazón": "44 px",
+  "Nombre": "Familjen Grotesk en negrita, 16 px",
+  "Puntos": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "naranja-fuerte",
+  "naranja-texto",
+  "superficie",
+  "foto-producto",
+  "barra-pista",
+  "linea",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El botón dice en voz alta qué premio se canjea y por cuántos puntos.",
+  "El corazón avisa si está guardado y envía `sw-cambio`."
+ ],
+ "html": "<article class=\"sw-producto\"><button type=\"button\" class=\"sw-producto__ver\"><span class=\"sw-producto__foto\"><picture class=\"sw-foto\"><img src=\"fotos/hervidor.webp\" alt=\"\"></picture></span><strong>Hervidor</strong><span class=\"sw-producto__datos\"><span>Electrohogar</span><span class=\"sw-producto__nota\">[ícono estrella 16px]<b>4,5</b></span></span></button><span class=\"sw-barra sw-barra--fina\" aria-hidden=\"true\"><span style=\"width:100%\"></span></span><div class=\"sw-producto__pie\"><span class=\"sw-producto__puntos\">368 pts</span><button type=\"button\" class=\"sw-boton sw-boton--principal sw-boton--compacto\" aria-label=\"Canjear Hervidor por 368 puntos\">Canjear[ícono canjear 16px]</button></div><button type=\"button\" class=\"sw-favorito\" data-sw=\"favorito\" aria-pressed=\"false\" aria-label=\"Favorito: Hervidor\">[ícono favorito 24px]</button></article>"
+}

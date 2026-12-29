@@ -1,0 +1,74 @@
+{
+ "nombre": "Medalla",
+ "grupo": "Logros",
+ "funcion": "tarjetaMedalla",
+ "resumen": "Reconoce un logro con hechos.",
+ "pantallas": [
+  "Mis logros",
+  "Muro"
+ ],
+ "usar": [
+  "Cuatro por fila en web, una por fila en celular."
+ ],
+ "evitar": [
+  "Frases vacías como «¡Eres increíble!»: di qué logró."
+ ],
+ "propiedades": {
+  "nombre": {
+   "descripcion": "Nombre del logro.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Por qué la ganó o cómo ganarla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "fecha": {
+   "descripcion": "Cuándo la ganó.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "dibujo": {
+   "descripcion": "Dibujo de la medalla.",
+   "tipo": "opción",
+   "opciones": [
+    "medalla-primer-desafio",
+    "medalla-primer-premio",
+    "medalla-primer-cliente"
+   ],
+   "obligatoria": true
+  },
+  "porGanar": {
+   "descripcion": "Atenuada, con un enlace para saber cómo ganarla.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "Ganada: Borde continuo y fecha.",
+  "Por ganar: Borde cortado, medalla al 45% y enlace."
+ ],
+ "medidas": {
+  "Relleno": "20 px",
+  "Medalla": "84 px",
+  "Radio": "10 px",
+  "Nombre": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "superficie",
+  "linea",
+  "borde-control",
+  "inactivo-texto",
+  "foco",
+  "medalla"
+ ],
+ "accesibilidad": [
+  "El nombre va escrito: el dibujo es decorativo."
+ ],
+ "html": "<article class=\"sw-medalla\">[medalla de ilustracion.svg]<div><strong>Primer desafío</strong><p>Cumpliste el primero.</p><small>15 de octubre</small></div></article>"
+}

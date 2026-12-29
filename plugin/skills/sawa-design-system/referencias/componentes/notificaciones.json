@@ -1,0 +1,54 @@
+{
+ "nombre": "Notificación",
+ "grupo": "Avisos",
+ "funcion": "notificaciones",
+ "resumen": "Cuenta algo que pasó y ofrece el paso que sigue.",
+ "pantallas": [
+  "Notificaciones"
+ ],
+ "usar": [
+  "Con una sola idea y, como máximo, un enlace."
+ ],
+ "evitar": [
+  "Humor en los problemas.",
+  "«Hoy» o «ayer»: usa la fecha."
+ ],
+ "propiedades": {
+  "lista": {
+   "descripcion": "Cada aviso, el más reciente primero.",
+   "tipo": "datos",
+   "forma": "lista de { titulo, fecha, texto, icono, accion, sinLeer, problema }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Sin leer: Punto naranja a la derecha.",
+  "Leída: Sin punto.",
+  "Problema: Círculo rojo suave con ícono rojo.",
+  "Sin notificaciones: Dice que no hay notificaciones. No lleva acción. Usa el componente Vacío."
+ ],
+ "medidas": {
+  "Círculo": "44 px",
+  "Ícono": "24 px",
+  "Título": "Lato en negrita, 16 px",
+  "Texto": "Lato, 16 px",
+  "Punto": "8 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "celeste-suave",
+  "linea",
+  "alerta-problema",
+  "alerta-problema-icono",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El punto dice «Sin leer» en voz alta."
+ ],
+ "html": "<ul class=\"sw-notificaciones\"><li><span class=\"sw-notificaciones__icono problema\">[ícono problema 24px]</span><div><p><strong>No pudimos enviar tu sartén de 28 cm</strong><small>22 dic</small></p><p>Se agotó. Ya te devolvimos los 551 puntos.</p><button type=\"button\" class=\"sw-boton-texto\"><span>Elegir otro</span></button></div><span class=\"sw-notificaciones__punto\" role=\"img\" aria-label=\"Sin leer\"></span></li><li><span class=\"sw-notificaciones__icono\">[ícono listo 24px]</span><div><p><strong>Tus audífonos llegaron</strong><small>21 dic</small></p><p>Puedes pedir un cambio hasta el 24.</p></div><span class=\"sw-notificaciones__punto\" role=\"img\" aria-label=\"Sin leer\"></span></li><li><span class=\"sw-notificaciones__icono\">[ícono en-camino 24px]</span><div><p><strong>Tu cafetera va en camino</strong><small>18 dic</small></p><p>Te avisaremos cuando llegue.</p><button type=\"button\" class=\"sw-boton-texto\"><span>Seguir mi canje</span></button></div></li></ul>"
+}

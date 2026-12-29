@@ -1,0 +1,86 @@
+{
+ "nombre": "Alerta",
+ "grupo": "Avisos",
+ "funcion": "alerta",
+ "resumen": "Explica algo importante dentro de la página, junto a lo que afecta.",
+ "pantallas": [
+  "Cualquier pantalla"
+ ],
+ "usar": [
+  "Cuando la persona debe saberlo antes de seguir.",
+  "Arriba del contenido que afecta.",
+  "En un problema: di qué pasó y qué puede hacer."
+ ],
+ "evitar": [
+  "Más de una a la vez en la misma pantalla.",
+  "Para confirmar una acción chica: ahí va el mensaje breve.",
+  "Para el error de un campo: va bajo el campo."
+ ],
+ "propiedades": {
+  "tipo": {
+   "descripcion": "Qué clase de aviso es. Cambia el ícono y el color.",
+   "tipo": "opción",
+   "opciones": [
+    "informacion",
+    "listo",
+    "advertencia",
+    "problema"
+   ],
+   "porDefecto": "informacion"
+  },
+  "titulo": {
+   "descripcion": "Qué pasa, en una frase.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Qué significa o qué se resolvió.",
+   "tipo": "texto",
+   "porDefecto": "sin texto"
+  },
+  "accion": {
+   "descripcion": "El paso que sigue.",
+   "tipo": "texto",
+   "porDefecto": "sin acción"
+  },
+  "cerrar": {
+   "descripcion": "Permite cerrarla.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "Información: Celeste.",
+  "Listo: Verde, con visto bueno.",
+  "Advertencia: Amarillo, con triángulo.",
+  "Problema: Rojo, con signo de exclamación.",
+  "Con botón cerrar: Desaparece al cerrarla."
+ ],
+ "medidas": {
+  "Relleno": "16 px",
+  "Espacio": "12 px",
+  "Ícono": "24 px",
+  "Radio": "10 px",
+  "Letra": "Lato, 16 px; título en negrita"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "alerta-listo",
+  "alerta-listo-icono",
+  "alerta-problema",
+  "alerta-problema-icono",
+  "alerta-advertencia",
+  "alerta-advertencia-icono",
+  "alerta-informacion",
+  "alerta-informacion-icono",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El problema se lee de inmediato; los otros, sin interrumpir.",
+  "El tipo se entiende por el ícono y el texto, no solo por el color."
+ ],
+ "html": "<div class=\"sw-alerta\" role=\"status\">[ícono informacion 24px]<div class=\"sw-alerta__texto\"><strong>Tus puntos están en revisión</strong><p>Se cargan los primeros días hábiles de enero.</p></div></div>"
+}

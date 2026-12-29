@@ -1,0 +1,29 @@
+/* Generado desde tokens.json con "npm run tokens". No editar. */
+.sw-texto-celebracion { margin: 0; font: 700 92px/92px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -4px; }
+.sw-texto-bienvenida { margin: 0; font: 600 60px/64px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -2px; }
+.sw-texto-pagina-persona { margin: 0; font: 600 48px/52px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -2px; }
+.sw-texto-ingreso { margin: 0; font: 600 48px/52px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -2px; }
+.sw-texto-producto { margin: 0; font: 600 48px/52px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -2px; }
+.sw-texto-ventana { margin: 0; font: 700 32px/36px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -1px; }
+.sw-texto-banner { margin: 0; font: 400 32px/36px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -1px; }
+.sw-texto-saludo { margin: 0; font: 700 32px/40px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -1px; }
+.sw-texto-pantalla { margin: 0; font: 600 28px/32px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: -1px; }
+.sw-texto-seccion { margin: 0; font: 600 24px/28px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-tarjeta { margin: 0; font: 700 20px/24px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-tarjeta-producto { margin: 0; font: 700 16px/20px 'Familjen Grotesk', Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-cuerpo { margin: 0; font: 400 16px/22px Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-boton { margin: 0; font: 700 16px/22px Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-secundario { margin: 0; font: 400 14px/20px Lato, sans-serif; letter-spacing: 0; }
+.sw-texto-menu { margin: 0; font: 400 14px/16px Lato, sans-serif; letter-spacing: 0; }
+@media (max-width: 767px) {
+  .sw-texto-bienvenida { font-size: 32px; line-height: 36px; letter-spacing: -1px; }
+  .sw-texto-pagina-persona { font-size: 32px; line-height: 36px; letter-spacing: -1px; }
+  .sw-texto-ingreso { font-size: 32px; line-height: 36px; letter-spacing: -1px; }
+  .sw-texto-producto { font-size: 28px; line-height: 32px; letter-spacing: -1px; }
+  .sw-texto-ventana { font-size: 28px; line-height: 32px; letter-spacing: -1px; }
+  .sw-texto-banner { font-size: 20px; line-height: 24px; letter-spacing: 0; }
+  .sw-texto-saludo { font-size: 28px; line-height: 36px; letter-spacing: -1px; }
+  .sw-texto-pantalla { font-size: 20px; line-height: 24px; letter-spacing: 0; }
+  .sw-texto-seccion { font-size: 20px; line-height: 24px; letter-spacing: 0; }
+  .sw-texto-tarjeta { font-size: 16px; line-height: 20px; letter-spacing: 0; }
+}

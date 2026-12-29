@@ -1,0 +1,12 @@
+{
+  "name": "sawa",
+  "owner": { "name": "Sawa" },
+  "description": "Herramientas de Sawa para Claude.",
+  "plugins": [
+    {
+      "name": "sawa-design-system",
+      "source": "./plugin",
+      "description": "Colores, letra, componentes y reglas de la plataforma de incentivos de Sawa."
+    }
+  ]
+}

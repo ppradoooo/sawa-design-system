@@ -1,0 +1,117 @@
+{
+ "nombre": "Menú web",
+ "grupo": "Navegación",
+ "funcion": "menuWeb",
+ "resumen": "Lleva a las secciones de la plataforma en computador.",
+ "pantallas": [
+  "Inicio",
+  "Menú abierto",
+  "en web"
+ ],
+ "usar": [
+  "En todas las pantallas web, a la izquierda."
+ ],
+ "evitar": [
+  "Agregar secciones sin rediseñar el alto del menú."
+ ],
+ "propiedades": {
+  "activa": {
+   "descripcion": "Sección en la que está la persona.",
+   "tipo": "opción",
+   "opciones": [
+    "Inicio",
+    "Desafíos",
+    "Premios",
+    "Novedades",
+    "Ayuda"
+   ],
+   "porDefecto": "Inicio"
+  },
+  "abierto": {
+   "descripcion": "Muestra los nombres al lado.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "sinLeer": {
+   "descripcion": "Avisos sin leer.",
+   "tipo": "número",
+   "porDefecto": "0"
+  },
+  "puntos": {
+   "descripcion": "Saldo de la persona.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "puedeCanjear": {
+   "descripcion": "Muestra «¡Ya puedes canjear!» al abrir.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "persona": {
+   "descripcion": "Nombre completo.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "iniciales": {
+   "descripcion": "Dos letras.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "cliente": {
+   "descripcion": "Nombre del programa.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "logo": {
+   "descripcion": "Dirección del logo del cliente.",
+   "tipo": "texto",
+   "porDefecto": "espacio marcado"
+  },
+  "fondo": {
+   "descripcion": "Blanco, o el color principal del cliente.",
+   "tipo": "opción",
+   "opciones": [
+    "blanco",
+    "marca"
+   ],
+   "porDefecto": "blanco"
+  }
+ },
+ "estados": [
+  "Cerrado: 104 px de ancho, con el nombre bajo el ícono.",
+  "Abierto: 240 px, con el nombre al lado.",
+  "Opción activa: Fondo celeste, texto azul en negrita.",
+  "Con el color de la marca: Fondo del color principal y opción activa en blanco.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Con el cursor encima: Fondo celeste; si está relleno, un azul más oscuro."
+ ],
+ "medidas": {
+  "Ancho": "104 px; 240 abierto",
+  "Alto": "820 px",
+  "Opción": "64 px de alto",
+  "Ícono": "24 px",
+  "Radio": "14 px; 10 en la opción",
+  "Letra": "Lato, 14 px; 16 abierto"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "contador-fondo",
+  "superficie",
+  "celeste-suave",
+  "celeste-fuerte",
+  "menu-celular",
+  "menu-celular-activo",
+  "menu-celular-texto",
+  "borde-control",
+  "foco"
+ ],
+ "accesibilidad": [
+  "La sección actual se marca con `aria-current`.",
+  "El botón de abrir avisa si el menú está abierto.",
+  "Todas las letras miden 14 px o más."
+ ],
+ "html": "<nav class=\"sw-menu\" aria-label=\"Principal\" data-abierto=\"false\">\n  <div class=\"sw-menu__marca\"><span class=\"sw-menu__logo\" aria-hidden=\"true\">Logo</span><span><strong>Nombre del cliente</strong><small>by Sawa</small></span></div>\n  <div class=\"sw-menu__lista\"><button type=\"button\" class=\"sw-menu__opcion\" aria-current=\"page\">[ícono inicio 24px]<span>Inicio</span></button><button type=\"button\" class=\"sw-menu__opcion\">[ícono desafios 24px]<span>Desafíos</span></button><button type=\"button\" class=\"sw-menu__opcion\">[ícono premios 24px]<span>Premios</span></button><button type=\"button\" class=\"sw-menu__opcion\">[ícono novedades 24px]<span>Novedades</span></button><button type=\"button\" class=\"sw-menu__opcion\">[ícono ayuda 24px]<span>Ayuda</span></button></div>\n  <button type=\"button\" class=\"sw-menu__opcion sw-menu__avisos\"><span class=\"sw-menu__campana\">[ícono notificaciones 24px]<span class=\"sw-contador\" aria-hidden=\"true\">2</span></span><span>Notificaciones<span class=\"sw-oculto\">, 2 sin leer</span></span></button>\n  <button type=\"button\" class=\"sw-menu__puntos\"><strong>547</strong> <span>puntos</span><small>¡Ya puedes canjear!</small></button>\n  <button type=\"button\" class=\"sw-menu__perfil\"><span class=\"sw-avatar sw-avatar--menu\">CR</span><span><strong>Camila Rojas</strong>Mi perfil</span></button>\n  <button type=\"button\" class=\"sw-menu__abrir\" data-sw=\"menu\" aria-expanded=\"false\" aria-label=\"Abrir menú\"><span>[ícono adelante 20px]</span></button>\n</nav>"
+}

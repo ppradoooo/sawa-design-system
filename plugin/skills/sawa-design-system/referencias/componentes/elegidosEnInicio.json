@@ -1,0 +1,53 @@
+{
+ "nombre": "Elegidos en Inicio",
+ "grupo": "Premios",
+ "funcion": "elegidosEnInicio",
+ "resumen": "Muestra en Inicio los premios por los que va la persona.",
+ "pantallas": [
+  "Inicio"
+ ],
+ "usar": [
+  "En Inicio, bajo el carrusel y junto al ranking."
+ ],
+ "evitar": [
+  "Mostrar más de dos: el resto va en Favoritos."
+ ],
+ "propiedades": {
+  "premios": {
+   "descripcion": "Hasta dos. Si no hay, invita a elegir uno.",
+   "tipo": "datos",
+   "forma": "lista de premio elegido",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Con premios: Durazno el primero y celeste el segundo.",
+  "Ya le alcanza: Agrega el botón Canjear.",
+  "Sin premios: Una frase y el botón «Elegir un premio»."
+ ],
+ "medidas": {
+  "Espacio": "16 px",
+  "Título": "Familjen Grotesk, 24 px",
+  "Foto": "138 px de alto"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "superficie",
+  "barra-pista",
+  "borde-control",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El título es un encabezado: el lector de pantalla puede saltar a esta parte."
+ ],
+ "html": "<section class=\"sw-elegidos-inicio\"><h2>Tus premios elegidos</h2><div><div class=\"sw-elegido\"><button type=\"button\" class=\"sw-elegido__ver\"><span class=\"sw-elegido__foto sw-elegido__foto--durazno\"><picture class=\"sw-foto sw-foto--recortada\"><img src=\"fotos/audifonos-recortada.webp\" alt=\"\"></picture></span><strong>Audífonos</strong><span class=\"sw-barra\" aria-hidden=\"true\"><span style=\"width:85%\"></span></span><b>Con 93 puntos más</b><span>lo logras. Tu desafío de venta suma 700</span></button></div><div class=\"sw-elegido\"><button type=\"button\" class=\"sw-elegido__ver\"><span class=\"sw-elegido__foto sw-elegido__foto--celeste\"><picture class=\"sw-foto sw-foto--recortada\"><img src=\"fotos/robot-de-cocina-recortada.webp\" alt=\"\"></picture></span><strong>Robot de cocina</strong><span class=\"sw-barra\" aria-hidden=\"true\"><span style=\"width:48%\"></span></span><b>Con 573 puntos más</b><span>lo logras. Tu desafío de venta suma 700</span></button></div></div></section>"
+}

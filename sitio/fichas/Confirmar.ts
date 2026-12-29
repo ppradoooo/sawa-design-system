@@ -1,0 +1,51 @@
+import type { Ficha } from '../tipos';
+
+export default {
+  nombre: 'Confirmar canje',
+  grupo: 'Ventanas',
+  funcion: 'confirmarCanje',
+  ventana: true,
+  resumen: 'Pide confirmar antes de gastar puntos.',
+  pantallas: ['Confirmar'],
+  usar: ['Siempre antes de canjear.', 'Con la dirección como lo más visible.'],
+  evitar: ['Esconder el plazo o las condiciones.'],
+  propiedades: {
+    id: { descripcion: 'Único. Sirve para abrirla.', tipo: 'texto', obligatoria: true },
+    premio: { descripcion: 'Nombre del premio.', tipo: 'texto', obligatoria: true },
+    detalle: { descripcion: 'Costo y saldo que queda.', tipo: 'texto', obligatoria: true },
+    lugar: { descripcion: 'Nombre de la dirección.', tipo: 'texto', obligatoria: true },
+    direccion: { descripcion: 'Calle y número.', tipo: 'texto', obligatoria: true },
+    ciudad: { descripcion: 'Comuna o ciudad.', tipo: 'texto', obligatoria: true },
+    condiciones: { descripcion: 'Plazo y cambios.', tipo: 'texto', obligatoria: true },
+    foto: {
+      descripcion: 'Foto real del premio, nunca un dibujo. Con `recortada` se ve completo y con aire alrededor.',
+      tipo: 'datos',
+      forma: '{ url, recortada? }',
+      obligatoria: true,
+    },
+  },
+  ejemplo: { nombre: 'Con dirección', datos: {
+    id: 'v-confirmar',
+    premio: 'Hervidor',
+    detalle: '368 puntos. Te quedarían 179.',
+    lugar: 'Casa',
+    direccion: 'Av. Ejemplo 123, depto. 45',
+    ciudad: 'Santiago',
+    condiciones: 'Llega en 5 días hábiles. Hasta que lo confirmemos puedes cambiar la dirección o anular.',
+    foto: { url: 'fotos/hervidor.webp' },
+  } },
+  variantes: [{ nombre: 'Celular', datos: { id: 'v-conf-cel' }, celular: true, alto: 720 }],
+  estados: [
+    { nombre: 'Con dirección', detalle: 'Lista para canjear.', situacion: 'listo' },
+    { nombre: 'Sin dirección', detalle: 'Pide agregar una: por construir.', situacion: 'por hacer' },
+    { nombre: 'Enviando', detalle: 'Falta diseñarlo.', situacion: 'por hacer' },
+  ],
+  medidas: [
+    ['Ancho', '460 px; todo el ancho en celular'],
+    ['Relleno', '24 px'],
+    ['Botones', '52 px; 44 el de cambiar dirección'],
+    ['Dirección', 'Familjen Grotesk en negrita, 24 px'],
+    ['Radio', '14 px'],
+  ],
+  accesibilidad: ['Usa `dialog`: el teclado queda dentro y se cierra con Escape.'],
+} satisfies Ficha;

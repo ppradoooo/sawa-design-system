@@ -1,0 +1,42 @@
+{
+ "nombre": "Pasos",
+ "grupo": "Desafíos",
+ "funcion": "pasos",
+ "resumen": "Explica cómo lograr un desafío, en orden.",
+ "pantallas": [
+  "Detalle de venta",
+  "Detalle de clientes"
+ ],
+ "usar": [
+  "Con dos a cuatro pasos cortos."
+ ],
+ "evitar": [
+  "Para listas sin orden."
+ ],
+ "propiedades": {
+  "lista": {
+   "descripcion": "Cada paso, en orden.",
+   "tipo": "datos",
+   "forma": "lista de { titulo, texto }",
+   "obligatoria": true
+  }
+ },
+ "estados": [],
+ "medidas": {
+  "Relleno": "16 x 20 px",
+  "Número": "44 px",
+  "Espacio entre pasos": "8 px",
+  "Radio": "10 px",
+  "Título": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "texto",
+  "texto-medio",
+  "celeste-suave",
+  "linea"
+ ],
+ "accesibilidad": [
+  "Es una lista numerada real."
+ ],
+ "html": "<ol class=\"sw-pasos\"><li><span aria-hidden=\"true\">1</span><div><strong>Vende a cualquier cliente</strong><p>Todas tus ventas del mes suman.</p></div></li><li><span aria-hidden=\"true\">2</span><div><strong>Llega al 95%</strong><p>Desde ahí ganas 700 puntos.</p></div></li><li><span aria-hidden=\"true\">3</span><div><strong>Sigue y gana más</strong><p>Al 100% y al 120% suben tus puntos.</p></div></li></ol>"
+}

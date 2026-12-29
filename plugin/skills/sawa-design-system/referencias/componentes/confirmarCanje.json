@@ -1,0 +1,89 @@
+{
+ "nombre": "Confirmar canje",
+ "grupo": "Ventanas",
+ "funcion": "confirmarCanje",
+ "resumen": "Pide confirmar antes de gastar puntos.",
+ "pantallas": [
+  "Confirmar"
+ ],
+ "usar": [
+  "Siempre antes de canjear.",
+  "Con la dirección como lo más visible."
+ ],
+ "evitar": [
+  "Esconder el plazo o las condiciones."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Único. Sirve para abrirla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "premio": {
+   "descripcion": "Nombre del premio.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "detalle": {
+   "descripcion": "Costo y saldo que queda.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "lugar": {
+   "descripcion": "Nombre de la dirección.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "direccion": {
+   "descripcion": "Calle y número.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "ciudad": {
+   "descripcion": "Comuna o ciudad.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "condiciones": {
+   "descripcion": "Plazo y cambios.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "foto": {
+   "descripcion": "Foto real del premio, nunca un dibujo. Con `recortada` se ve completo y con aire alrededor.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Con dirección: Lista para canjear.",
+  "Sin dirección: Pide agregar una: por construir. (por hacer)",
+  "Enviando: Falta diseñarlo. (por hacer)"
+ ],
+ "medidas": {
+  "Ancho": "460 px; todo el ancho en celular",
+  "Relleno": "24 px",
+  "Botones": "52 px; 44 el de cambiar dirección",
+  "Dirección": "Familjen Grotesk en negrita, 24 px",
+  "Radio": "14 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-suave",
+  "superficie",
+  "foto-producto",
+  "borde-control",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa `dialog`: el teclado queda dentro y se cierra con Escape."
+ ],
+ "html": "<dialog class=\"sw-ventana sw-ventana--tarea\" id=\"v-confirmar\" aria-labelledby=\"v-confirmar-t\"><div class=\"sw-confirmar__premio\"><span><picture class=\"sw-foto\"><img src=\"fotos/hervidor.webp\" alt=\"\"></picture></span><div><h2 id=\"v-confirmar-t\">¿Canjear Hervidor?</h2><p>368 puntos. Te quedarían 179.</p></div></div><section class=\"sw-confirmar__destino\" aria-label=\"Dirección de entrega\"><p>[ícono direccion 24px]<span>Lo enviamos a <strong>Casa</strong></span></p><strong>Av. Ejemplo 123, depto. 45</strong><span>Santiago</span><button type=\"button\" class=\"sw-boton sw-boton--borde sw-boton--grande sw-boton--ancho\">Cambiar o agregar dirección</button></section><p class=\"sw-confirmar__condiciones\">Llega en 5 días hábiles. Hasta que lo confirmemos puedes cambiar la dirección o anular.</p><button type=\"button\" class=\"sw-boton sw-boton--principal sw-boton--grande sw-boton--ancho\">Canjear y enviar a Casa</button><span data-sw=\"cerrar\"><button type=\"button\" class=\"sw-boton sw-boton--borde sw-boton--grande sw-boton--ancho\">Seguir juntando</button></span></dialog>"
+}

@@ -1,0 +1,70 @@
+{
+ "nombre": "Botón de ícono",
+ "grupo": "Base",
+ "funcion": "botonIcono",
+ "resumen": "Una acción muy conocida que se entiende sin texto.",
+ "pantallas": [
+  "Notificaciones",
+  "Confirmar",
+  "Catálogo",
+  "Bienvenida"
+ ],
+ "usar": [
+  "Para cerrar, volver, enviar o guardar un favorito.",
+  "Con círculo blanco cuando va sobre una foto."
+ ],
+ "evitar": [
+  "Íconos que la persona tenga que adivinar: ahí va un botón de texto."
+ ],
+ "propiedades": {
+  "icono": {
+   "descripcion": "Cuál se muestra.",
+   "tipo": "opción",
+   "opciones": [
+    "cerrar",
+    "volver",
+    "favorito",
+    "enviar",
+    "pausa"
+   ],
+   "obligatoria": true
+  },
+  "etiqueta": {
+   "descripcion": "Qué hace. No se ve, pero se escucha.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "sobreFoto": {
+   "descripcion": "Agrega un círculo blanco.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "deshabilitado": {
+   "descripcion": "No se puede tocar.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "Normal: Ícono azul, sin fondo.",
+  "Con el cursor encima: Fondo celeste; si está relleno, un azul más oscuro.",
+  "Presionado: Un tono más fuerte que con el cursor encima.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Deshabilitado: Atenuado."
+ ],
+ "medidas": {
+  "Tamaño para tocar": "44 px",
+  "Ícono": "24 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "superficie",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "La etiqueta es obligatoria."
+ ],
+ "html": "<button type=\"button\" class=\"sw-boton-icono\" aria-label=\"Cerrar\">[ícono cerrar 24px]</button>"
+}

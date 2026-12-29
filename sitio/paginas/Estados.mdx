@@ -1,0 +1,33 @@
+import { MatrizEstados, CamposEstados, Tabla, Copiar } from '../bloques.jsx';
+
+# Estados
+
+Cómo responde todo lo que se puede tocar. La regla es la misma para cada pieza, así la persona la aprende una vez.
+
+<MatrizEstados />
+
+## La regla
+<Tabla columnas={['Estado', 'Qué cambia', 'Color']} filas={[
+  ['Cursor encima, pieza azul', 'Azul más oscuro', <Copiar texto="var(--sw-color-accion-encima)" />],
+  ['Cursor encima, pieza sin relleno', 'Fondo celeste suave', <Copiar texto="var(--sw-color-celeste-suave)" />],
+  ['Presionado, pieza azul', 'Azul aún más oscuro', <Copiar texto="var(--sw-color-accion-presionado)" />],
+  ['Presionado, pieza sin relleno', 'Celeste más marcado', <Copiar texto="var(--sw-color-celeste-fuerte)" />],
+  ['Foco', 'Borde de 2 px, separado 2', <Copiar texto="var(--sw-color-foco)" />],
+  ['Deshabilitado', 'Fondo gris y texto suave', <Copiar texto="var(--sw-color-inactivo-fondo)" />],
+  ['Error', 'Mensaje en negrita y borde', <Copiar texto="var(--sw-color-error)" />],
+]} />
+
+## Campos
+Vacío, foco, error y deshabilitado.
+<CamposEstados />
+
+## Cuándo usar cada respuesta
+<Tabla columnas={['Situación', 'Usa']} filas={[
+  ['La persona tocó un botón y hay que esperar', 'El mismo botón, en Cargando'],
+  ['Está llegando el contenido de la pantalla', 'Cargando, con la forma de lo que viene'],
+  ['No hay nada que mostrar', 'Vacío, con un paso que sigue'],
+  ['Un dato quedó mal escrito', 'Error, debajo del campo'],
+  ['Se guardó algo chico', 'Mensaje breve'],
+  ['Algo falló', 'Vacío, con «Intentar de nuevo»'],
+  ['La persona logró algo', 'Celebración'],
+]} />

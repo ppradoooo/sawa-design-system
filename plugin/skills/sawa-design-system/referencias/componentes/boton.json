@@ -1,0 +1,108 @@
+{
+ "nombre": "Botón",
+ "grupo": "Base",
+ "funcion": "boton",
+ "resumen": "Inicia una acción importante, como canjear o continuar. Hay tres niveles: principal, con borde y de texto, que tiene su propia página.",
+ "pantallas": [
+  "Inicio",
+  "Confirmar",
+  "Entrar",
+  "Persona nueva"
+ ],
+ "usar": [
+  "Principal: para la acción más importante de un bloque, una sola vez.",
+  "Con borde: para la segunda opción, junto al principal.",
+  "De texto: para todo lo demás. Míralo en Botón de texto.",
+  "Con un verbo: Canjear ahora, Ver cómo lograrlo."
+ ],
+ "evitar": [
+  "Dos botones principales en el mismo bloque.",
+  "Deshabilitarlo sin explicar qué falta. Mejor déjalo activo y muestra el error al tocarlo.",
+  "Emojis o mayúsculas sostenidas en el texto."
+ ],
+ "propiedades": {
+  "texto": {
+   "descripcion": "Lo que dice el botón.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "tipo": {
+   "descripcion": "Principal es azul; borde es la segunda opción.",
+   "tipo": "opción",
+   "opciones": [
+    "principal",
+    "borde"
+   ],
+   "porDefecto": "principal"
+  },
+  "tamano": {
+   "descripcion": "Alto según el lugar.",
+   "tipo": "opción",
+   "opciones": [
+    "compacto",
+    "normal",
+    "grande"
+   ],
+   "porDefecto": "normal"
+  },
+  "ancho": {
+   "descripcion": "Ocupa todo el ancho disponible.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "deshabilitado": {
+   "descripcion": "No se puede tocar.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "cargando": {
+   "descripcion": "Muestra un círculo que gira y evita tocarlo dos veces.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "icono": {
+   "descripcion": "Ícono al final del texto.",
+   "tipo": "ícono",
+   "porDefecto": "sin ícono"
+  },
+  "etiqueta": {
+   "descripcion": "Texto para lectores de pantalla, si el botón necesita más contexto.",
+   "tipo": "texto",
+   "porDefecto": "el mismo texto"
+  }
+ },
+ "estados": [
+  "Normal: Fondo azul, o blanco con borde.",
+  "Con el cursor encima: Principal: azul más oscuro. Con borde: fondo celeste.",
+  "Presionado: Un tono más fuerte que con el cursor encima.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Deshabilitado: Fondo gris y texto suave. No se puede tocar.",
+  "Cargando: Círculo que gira y texto en curso, como «Canjeando»."
+ ],
+ "medidas": {
+  "Alto compacto": "40 px a la vista, 44 para tocar. En la tarjeta de producto",
+  "Alto normal": "44 px, en banners y tarjetas",
+  "Alto grande": "52 px, en ventanas y en el ingreso",
+  "Relleno lateral": "12, 16 o 24 px según el alto",
+  "Radio": "8 px",
+  "Letra": "Lato en negrita, 16 px; 14 en el compacto"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "superficie",
+  "borde-control",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Es un `button` real: funciona con teclado.",
+  "Mientras carga usa `aria-busy`: cambia también el texto, para que se entienda sin ver el círculo.",
+  "El texto cumple contraste en todos sus estados, en claro y oscuro."
+ ],
+ "html": "<button type=\"button\" class=\"sw-boton sw-boton--principal\">Ver cómo lograrlo</button>"
+}

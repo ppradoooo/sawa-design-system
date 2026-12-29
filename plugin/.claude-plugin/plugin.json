@@ -1,0 +1,9 @@
+{
+ "name": "sawa-design-system",
+ "displayName": "Design system de Sawa",
+ "version": "1.0.0",
+ "description": "Colores, letra, componentes y reglas de la plataforma de incentivos de Sawa.",
+ "author": {
+  "name": "Sawa"
+ }
+}

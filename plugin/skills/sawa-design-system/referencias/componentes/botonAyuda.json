@@ -1,0 +1,37 @@
+{
+ "nombre": "Botón de ayuda",
+ "grupo": "Navegación",
+ "funcion": "botonAyuda",
+ "resumen": "Abre la ayuda desde cualquier pantalla del celular.",
+ "pantallas": [
+  "Inicio",
+  "en celular"
+ ],
+ "usar": [
+  "Flotando abajo a la derecha, sobre la barra celular."
+ ],
+ "evitar": [
+  "En computador: la ayuda está en el menú."
+ ],
+ "propiedades": {},
+ "estados": [
+  "Normal: Círculo blanco con sombra.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Ayuda abierta: Falta diseñar el chat. (por hacer)"
+ ],
+ "medidas": {
+  "Tamaño": "54 px",
+  "Ícono": "24 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "superficie",
+  "linea",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Lleva la etiqueta «Abrir ayuda»."
+ ],
+ "html": "<button type=\"button\" class=\"sw-ayuda\" aria-label=\"Abrir ayuda\">[ícono chat 24px]</button>"
+}

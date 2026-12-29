@@ -1,0 +1,52 @@
+{
+ "nombre": "Avatar",
+ "grupo": "Base",
+ "funcion": "avatar",
+ "resumen": "Representa a una persona con sus iniciales.",
+ "pantallas": [
+  "Ranking",
+  "Menú",
+  "Muro"
+ ],
+ "usar": [
+  "Junto al nombre de la persona."
+ ],
+ "evitar": [
+  "Fotos de la persona: van sus iniciales."
+ ],
+ "propiedades": {
+  "iniciales": {
+   "descripcion": "Dos letras.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "tipo": {
+   "descripcion": "Normal en listas, menú en la navegación, propio para la persona que mira.",
+   "tipo": "opción",
+   "opciones": [
+    "normal",
+    "menu",
+    "propio"
+   ],
+   "porDefecto": "normal"
+  }
+ },
+ "estados": [],
+ "medidas": {
+  "Normal y propio": "40 px",
+  "Menú": "44 px",
+  "Letra": "Lato en negrita, 14 px; 16 en el menú"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "sobre-accion",
+  "texto",
+  "celeste-suave",
+  "celeste-fuerte"
+ ],
+ "accesibilidad": [
+  "Acompáñalo con el nombre escrito."
+ ],
+ "html": "<span class=\"sw-avatar\">FA</span>"
+}

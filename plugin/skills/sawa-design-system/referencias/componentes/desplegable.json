@@ -1,0 +1,59 @@
+{
+ "nombre": "Desplegable",
+ "grupo": "Base",
+ "funcion": "desplegable",
+ "resumen": "Guarda información secundaria hasta que la persona la pide.",
+ "pantallas": [
+  "Mis datos",
+  "Detalle del premio"
+ ],
+ "usar": [
+  "Para condiciones, detalles o ajustes poco frecuentes."
+ ],
+ "evitar": [
+  "Para esconder plazos o condiciones que la persona debe ver antes de decidir."
+ ],
+ "propiedades": {
+  "titulo": {
+   "descripcion": "Lo que siempre se ve.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "detalle": {
+   "descripcion": "Dato breve a la derecha.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "contenido": {
+   "descripcion": "Lo que aparece al abrir.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "abierto": {
+   "descripcion": "Si parte abierto.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "Cerrado: Flecha hacia abajo.",
+  "Abierto: Flecha hacia arriba y contenido visible.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro."
+ ],
+ "medidas": {
+  "Alto": "56 px",
+  "Letra del título": "Lato en negrita, 16 px",
+  "Letra del detalle": "Lato, 14 px"
+ },
+ "colores": [
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "linea",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa `details` y `summary`: funciona sin TypeScript."
+ ],
+ "html": "<details class=\"sw-desplegable\"><summary><span>Cómo te ven en el ranking</span><small>Solo mi puesto</small>[ícono desplegar 24px]</summary><div>Elige qué ven las demás personas de tu equipo.</div></details>"
+}

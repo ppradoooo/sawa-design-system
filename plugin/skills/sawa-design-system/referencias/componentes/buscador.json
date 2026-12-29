@@ -1,0 +1,53 @@
+{
+ "nombre": "Buscador",
+ "grupo": "Base",
+ "funcion": "buscador",
+ "resumen": "Encuentra un premio por nombre o categoría.",
+ "pantallas": [
+  "Catálogo"
+ ],
+ "usar": [
+  "En listas largas, junto a los filtros."
+ ],
+ "evitar": [
+  "En listas de menos de diez elementos."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Único en la página.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "etiqueta": {
+   "descripcion": "Nombre para lectores de pantalla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "ejemplo": {
+   "descripcion": "Ayuda dentro del campo.",
+   "tipo": "texto",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Vacío: Muestra el ejemplo.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Sin resultados: Usa el componente Vacío."
+ ],
+ "medidas": {
+  "Alto": "52 px",
+  "Ancho máximo": "340 px",
+  "Ícono": "20 px, a 16 px del borde",
+  "Radio": "8 px"
+ },
+ "colores": [
+  "texto",
+  "texto-suave",
+  "superficie-calida",
+  "foco"
+ ],
+ "accesibilidad": [
+  "La etiqueta no se ve, pero se lee en voz alta."
+ ],
+ "html": "<div class=\"sw-buscador\"><label class=\"sw-oculto\" for=\"buscar\">Buscar un premio</label>[ícono buscar 20px]<input id=\"buscar\" type=\"search\" placeholder=\"Buscar un premio o categoría\"></div>"
+}

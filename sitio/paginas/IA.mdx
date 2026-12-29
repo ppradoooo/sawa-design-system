@@ -1,0 +1,35 @@
+import { BotonCopiar, CopiarArchivoIA } from '../bloques.jsx';
+import guia from '../../AGENTS.md?raw';
+
+# Usarlo con IA
+
+Este design system también se puede entregar a una IA, como Claude, para que diseñe o programe con la visual de la plataforma.
+
+## Qué archivo entregar
+
+- **Para diseñar:** `sawa-design-system-ia.json`. Trae reglas, colores, letra, medidas, íconos, textos y el catálogo de componentes con su HTML.
+- **Para programar:** el repositorio completo. La IA lee primero `AGENTS.md`, que tiene las reglas y dónde está cada cosa.
+
+<CopiarArchivoIA />
+
+## Qué pedirle
+
+> Diseña la pantalla [nombre] con el design system adjunto. Usa solo sus componentes, colores y medidas. Si falta algo, dímelo antes de inventarlo.
+
+## Reglas que recibe
+
+<div className="d-todo"><BotonCopiar texto={guia}>Copiar las reglas</BotonCopiar><p>Son las mismas para cualquier IA. Pégalas al inicio de la conversación si no puedes adjuntar archivos.</p></div>
+
+- Usar solo los componentes, colores y medidas del sistema.
+- Preguntar o avisar cuando falta algo, sin inventarlo.
+- Premios siempre con foto real.
+- Nada de logos dibujados: se pide el archivo.
+- Textos en español de Chile, de tú.
+
+## Cómo revisar lo que entrega
+
+1. **Medidas:** números pares y sin decimales.
+2. **Colores:** todos con nombre, ninguno suelto.
+3. **Contraste:** 4,5 en textos y 3 en barras y bordes.
+4. **Botones:** uno principal por bloque.
+5. **Textos:** dicen lo que la persona logra, no lo que le falta.

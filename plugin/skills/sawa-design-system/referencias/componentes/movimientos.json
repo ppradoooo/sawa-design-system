@@ -1,0 +1,48 @@
+{
+ "nombre": "Movimientos",
+ "grupo": "Canjes",
+ "funcion": "movimientos",
+ "resumen": "Muestra los puntos que entraron y salieron.",
+ "pantallas": [
+  "Mis puntos"
+ ],
+ "usar": [
+  "Del más reciente al más antiguo."
+ ],
+ "evitar": [
+  "Rojo para lo que se gastó: un canje es un logro."
+ ],
+ "propiedades": {
+  "lista": {
+   "descripcion": "Cada movimiento. Los puntos pueden ser positivos, negativos o 0.",
+   "tipo": "datos",
+   "forma": "lista de { titulo, detalle, puntos }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Suma: Naranja, con signo más.",
+  "Resta: Azul, con signo menos.",
+  "Sin cambio: Azul, 0.",
+  "Sin movimientos: Dice que tiene 0 puntos e invita a ver los desafíos. Usa el componente Vacío."
+ ],
+ "medidas": {
+  "Relleno": "16 px arriba y abajo",
+  "Letra": "Lato, 16 px",
+  "Puntos": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-texto",
+  "linea",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El signo dice si suma o resta: no depende del color."
+ ],
+ "html": "<ul class=\"sw-movimientos\"><li><span><strong>Sartén de 28 cm</strong><small>22 dic, cancelado y devuelto</small></span><b class=\"\">0</b></li><li><span><strong>Cafetera de filtro</strong><small>15 dic, en ruta</small></span><b class=\"\">−590</b></li><li><span><strong>Venta de noviembre</strong><small>11 dic, llegaste al 97%</small></span><b class=\"suma\">+700</b></li></ul>"
+}

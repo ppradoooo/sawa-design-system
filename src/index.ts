@@ -1,0 +1,12 @@
+import './estilos.css';
+export * from './componentes/base';
+export * from './componentes/navegacion';
+export * from './componentes/desafios';
+export * from './componentes/premios';
+export * from './componentes/ranking';
+export * from './componentes/perfil';
+export * from './componentes/ventanas';
+export * from './componentes/avisos';
+export * from './componentes/marca';
+export { iniciar } from './componentes/iniciar';
+export { icono, ilustracion, type Foto, type NombreIcono, type NombreIlustracion } from './componentes/util';

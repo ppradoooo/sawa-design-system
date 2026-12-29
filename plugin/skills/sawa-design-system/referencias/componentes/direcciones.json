@@ -1,0 +1,47 @@
+{
+ "nombre": "Direcciones",
+ "grupo": "Canjes",
+ "funcion": "direcciones",
+ "resumen": "Administra dónde se reciben los premios.",
+ "pantallas": [
+  "Mis datos"
+ ],
+ "usar": [
+  "En el perfil, con una dirección principal."
+ ],
+ "evitar": [
+  "Más de tres direcciones."
+ ],
+ "propiedades": {
+  "lista": {
+   "descripcion": "Hasta tres direcciones.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, direccion, principal }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Principal: Lleva la etiqueta «Principal».",
+  "Otra: Permite usarla como principal.",
+  "Sin direcciones: Invita a agregar la primera dirección. Usa el componente Vacío."
+ ],
+ "medidas": {
+  "Relleno": "16 px",
+  "Espacio": "8 px",
+  "Radio": "10 px",
+  "Dirección": "Lato en negrita, 16 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "celeste-suave",
+  "linea",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "«Editar» se repite: agrega el nombre de la dirección a la etiqueta si hay más de una."
+ ],
+ "html": "<ul class=\"sw-direcciones\"><li>[ícono direccion 24px]<div><span>Casa<span class=\"sw-etiqueta sw-etiqueta--chica\">Principal</span></span><strong>Av. Ejemplo 123, depto. 45, Santiago</strong></div><button type=\"button\" class=\"sw-boton-texto\"><span>Editar</span></button></li><li>[ícono direccion 24px]<div><span>Trabajo</span><strong>Calle Muestra 456, oficina 8, Providencia</strong><button type=\"button\" class=\"sw-boton-texto\"><span>Usar como principal</span></button></div><button type=\"button\" class=\"sw-boton-texto\"><span>Editar</span></button></li></ul>"
+}

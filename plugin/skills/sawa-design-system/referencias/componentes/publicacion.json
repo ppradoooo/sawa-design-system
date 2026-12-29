@@ -1,0 +1,79 @@
+{
+ "nombre": "Publicación",
+ "grupo": "Avisos",
+ "funcion": "publicacion",
+ "resumen": "Comparte una novedad del equipo en el muro.",
+ "pantallas": [
+  "Muro"
+ ],
+ "usar": [
+  "Dos por fila en web, una en celular."
+ ],
+ "evitar": [
+  "Señalar a quien va último."
+ ],
+ "propiedades": {
+  "fecha": {
+   "descripcion": "Cuándo se publicó.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "titulo": {
+   "descripcion": "Qué pasó.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Una frase.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "meGusta": {
+   "descripcion": "Cantidad.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "comentarios": {
+   "descripcion": "Cantidad.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "accion": {
+   "descripcion": "Texto del enlace.",
+   "tipo": "texto",
+   "porDefecto": "sin enlace"
+  },
+  "foto": {
+   "descripcion": "Foto con `url`.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "porDefecto": "sin foto"
+  }
+ },
+ "estados": [
+  "Normal: Corazón en línea.",
+  "Con «me gusta»: Corazón naranja relleno.",
+  "Comentarios abiertos: Falta diseñarlo. (por hacer)"
+ ],
+ "medidas": {
+  "Foto": "230 px de alto",
+  "Relleno": "16 x 20 px",
+  "Radio": "14 px",
+  "Título": "Familjen Grotesk, 20 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-fuerte",
+  "linea",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "«Me gusta» dice cuántos hay y si está marcado.",
+  "Falta sumar uno al número cuando se marca."
+ ],
+ "html": "<article class=\"sw-publicacion\"><div class=\"sw-publicacion__foto\"></div><div class=\"sw-publicacion__texto\"><small>15 dic</small><h3>El equipo superó el 70% de la meta</h3><p>Siete personas empujando el mismo resultado.</p><div><button type=\"button\" data-sw=\"me-gusta\" aria-pressed=\"false\" aria-label=\"Me gusta, 24\">[ícono favorito 20px]<span>24</span></button><span>[ícono ayuda 20px]<span class=\"sw-oculto\">Comentarios: </span>7</span><button type=\"button\" class=\"sw-boton-texto\"><span>Ver el desafío</span></button></div></div></article>"
+}

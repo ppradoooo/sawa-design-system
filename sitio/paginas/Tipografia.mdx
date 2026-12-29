@@ -1,0 +1,52 @@
+import { Estilos, Tabla } from '../bloques.jsx';
+
+# Tipografía
+
+Dos familias, cada una con su papel.
+
+<Tabla columnas={['Familia', 'Para qué', 'Pesos']} filas={[
+  [<span style={{ font: "700 28px 'Familjen Grotesk'", letterSpacing: '-1px' }}>Familjen Grotesk</span>, 'Títulos, nombres de premios y cifras grandes', '400, 600 y 700'],
+  [<span style={{ font: '700 28px Lato' }}>Lato</span>, 'Todo lo demás: textos, botones, campos y menús', '400 y 700'],
+]} />
+
+## Tamaños
+Son nueve, siempre pares y sin decimales. Ningún componente usa otro.
+
+<Tabla columnas={['Tamaño', 'Interlineado en textos', 'Interlineado en títulos', 'Cuándo usarlo']} filas={[
+  ['14 px', '20 px', '—', 'Fecha, categoría, estado, menú (con interlineado de 16)'],
+  ['16 px', '22 px', '20 px', 'Mensajes, botones, campos y títulos chicos'],
+  ['20 px', '26 px', '24 px', 'Título de tarjeta'],
+  ['24 px', '30 px', '28 px', 'Título de sección y dirección'],
+  ['28 px', '—', '32 px', 'Título de pantalla'],
+  ['32 px', '—', '36 px', 'Saludo, banner y ventana'],
+  ['48 px', '—', '52 px', 'Nombre de persona, producto e ingreso'],
+  ['60 px', '—', '64 px', 'Bienvenida'],
+  ['92 px', '—', '92 px', 'Puntos ganados'],
+]} />
+
+Cada estilo tiene una clase lista. Cambia sola al tamaño celular bajo 768 px:
+
+```html
+<h2 class="sw-texto-seccion">Tus premios elegidos</h2>
+```
+
+## Títulos de pantalla
+Uno por pantalla.
+<Estilos grupo={[['bienvenida', 'Tu esfuerzo se convierte en premios'], ['pagina-persona', 'Camila Rojas'], ['ingreso', 'Entra a tu cuenta'], ['producto', 'Audífonos'], ['pantalla', 'Desafíos']]} />
+
+## Títulos de bloque
+<Estilos grupo={[['saludo', 'Hola, Camila'], ['banner', 'Vende $6.000.000 más'], ['seccion', 'Tus premios elegidos'], ['tarjeta', 'Activa 2 clientes más'], ['tarjeta-producto', 'Batería portátil']]} />
+
+## Celebración
+Solo cuando la persona logra algo.
+<Estilos grupo={[['celebracion', '+250'], ['ventana', '¡Felicidades!']]} />
+
+## Textos
+<Estilos grupo={[['cuerpo', 'Con $2.500.000 más subes al 2.º lugar.'], ['boton', 'Ver cómo lograrlo'], ['secundario', 'Falta poco'], ['menu', 'Inicio']]} />
+
+## Reglas
+- **Negrita:** para la cifra, el nombre o el dato que la persona busca. No para frases enteras.
+- **Título del banner:** normal, con la cifra y los puntos en negrita.
+- **Mayúsculas:** solo al inicio.
+- **Tamaño mínimo:** 14 px.
+- **Entre letras:** 0 hasta 24 px, −1 px en 28 y 32, −2 px en 48 y 60, y −4 px en 92.

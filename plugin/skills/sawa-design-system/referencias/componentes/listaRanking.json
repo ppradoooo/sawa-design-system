@@ -1,0 +1,49 @@
+{
+ "nombre": "Lista",
+ "grupo": "Ranking",
+ "funcion": "listaRanking",
+ "resumen": "Compara el avance de todo el equipo.",
+ "pantallas": [
+  "Ranking",
+  "Detalle de venta"
+ ],
+ "usar": [
+  "En la ventana de ranking y en el detalle del desafío."
+ ],
+ "evitar": [
+  "Mostrar montos de venta de otras personas: solo porcentajes."
+ ],
+ "propiedades": {
+  "personas": {
+   "descripcion": "En orden, de primero a último.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, iniciales, avance, propia }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Fila propia: Fondo celeste, nombre en negrita y barra naranja.",
+  "Otras filas: Barra azul grisácea."
+ ],
+ "medidas": {
+  "Alto mínimo de la fila": "56 px",
+  "Relleno lateral": "16 px",
+  "Avatar": "40 px",
+  "Barra": "6 px",
+  "Letra": "Lato, 16 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "sobre-accion",
+  "texto",
+  "naranja-claro",
+  "celeste-suave",
+  "barra-pista",
+  "barra-otros"
+ ],
+ "accesibilidad": [
+  "Es una lista numerada y las medallas también dicen el lugar."
+ ],
+ "html": "<ol class=\"sw-ranking\"><li class=\"\"><span class=\"sw-ranking__lugar\"><span class=\"sw-oculto\">1</span><svg class=\"sw-lugar\" width=\"30\" height=\"36\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#C9774A\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#F2C14E\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">1</text></svg></span><span class=\"sw-avatar\">FA</span><span class=\"sw-ranking__persona\">Felipe Araya<span class=\"sw-barra sw-barra--fina sw-barra--otros\" aria-hidden=\"true\"><span style=\"width:91%\"></span></span></span><strong>91%</strong></li><li class=\"\"><span class=\"sw-ranking__lugar\"><span class=\"sw-oculto\">2</span><svg class=\"sw-lugar\" width=\"30\" height=\"36\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#8DB7DB\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#BCC7D2\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">2</text></svg></span><span class=\"sw-avatar\">PR</span><span class=\"sw-ranking__persona\">Paula Ríos<span class=\"sw-barra sw-barra--fina sw-barra--otros\" aria-hidden=\"true\"><span style=\"width:88%\"></span></span></span><strong>88%</strong></li><li class=\"propia\"><span class=\"sw-ranking__lugar\"><span class=\"sw-oculto\">3</span><svg class=\"sw-lugar\" width=\"30\" height=\"36\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#B4C6D8\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#D08E5B\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">3</text></svg></span><span class=\"sw-avatar sw-avatar--propio\">Tú</span><span class=\"sw-ranking__persona\">Tú<span class=\"sw-barra sw-barra--fina\" aria-hidden=\"true\"><span style=\"width:83%\"></span></span></span><strong>83%</strong></li><li class=\"\"><span class=\"sw-ranking__lugar\">4</span><span class=\"sw-avatar\">DP</span><span class=\"sw-ranking__persona\">Diego Paredes<span class=\"sw-barra sw-barra--fina sw-barra--otros\" aria-hidden=\"true\"><span style=\"width:76%\"></span></span></span><strong>76%</strong></li></ol>"
+}

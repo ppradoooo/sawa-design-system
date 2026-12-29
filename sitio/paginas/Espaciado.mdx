@@ -1,0 +1,35 @@
+import { Espacios, Tabla } from '../bloques.jsx';
+
+# Espaciado
+
+Mientras más relacionadas están dos cosas, menos espacio llevan entre sí.
+
+Son nueve medidas:
+
+<Espacios />
+
+## Medidas de la pantalla
+
+<Tabla columnas={['Qué', 'Web', 'Celular']} filas={[
+  ['Ancho del contenido', '1.256 px como máximo', '350 px en una pantalla de 390'],
+  ['Margen lateral', 'El que quede al centrar', '20 px'],
+  ['Menú', '104 px, 240 px abierto', '358 px, abajo'],
+  ['Tarjetas de producto por fila', '4 en Inicio, 5 en Catálogo', '2'],
+  ['Área mínima para tocar', '44 px', '44 px'],
+]} />
+
+## Reglas
+- **Números pares y sin decimales** en letra, interlineado, espacios, altos, íconos y radios.
+- **Líneas:** las de 1 px son la única excepción, y no suman al alto de la pieza cuando separan filas.
+- **Ajuste fino:** 2 px solo dentro de una pieza chica, como entre un nombre y su detalle.
+- **Anchos que se adaptan:** las tarjetas y dibujos siguen el ancho de su columna. El alto de la foto se ajusta solo a un número par.
+
+## Altos
+
+<Tabla columnas={['Alto', 'Dónde']} filas={[
+  ['40 px', 'Botón compacto, con 44 px para tocar'],
+  ['44 px', 'Botón normal, filtros, pestañas, ordenar e ícono'],
+  ['52 px', 'Botón grande, campo, buscador y opción del menú celular'],
+  ['56 px', 'Fila del ranking, interruptor y desplegable'],
+  ['64 px', 'Opción del menú web y casilla del código'],
+]} />

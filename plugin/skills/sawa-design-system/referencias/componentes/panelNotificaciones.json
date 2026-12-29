@@ -1,0 +1,58 @@
+{
+ "nombre": "Panel de notificaciones",
+ "grupo": "Avisos",
+ "funcion": "panelNotificaciones",
+ "resumen": "Reúne los últimos avisos al tocar Notificaciones en el menú.",
+ "pantallas": [
+  "Notificaciones",
+  "en web y celular"
+ ],
+ "usar": [
+  "En web, flotando junto al menú.",
+  "En celular, subiendo desde abajo sobre un velo."
+ ],
+ "evitar": [
+  "Listas muy largas: el resto va en «Ver todas»."
+ ],
+ "propiedades": {
+  "lista": {
+   "descripcion": "Cada aviso, el más reciente primero. Cuenta solo los que están sin leer.",
+   "tipo": "datos",
+   "forma": "lista de { titulo, fecha, texto, icono, accion, sinLeer, problema }",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Con avisos sin leer: Dice cuántos hay y ofrece marcarlos como leídos.",
+  "Al día: Dice «Estás al día» y no muestra esa opción.",
+  "Sin avisos: Falta diseñarlo. (por hacer)",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro."
+ ],
+ "medidas": {
+  "Ancho": "420 px; todo el ancho en celular",
+  "Alto máximo": "720 px; 90% de la pantalla en celular",
+  "Relleno": "24 px; 12 abajo",
+  "Radio": "14 px; en celular, solo arriba",
+  "Título": "Familjen Grotesk, 24 px"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "superficie",
+  "celeste-suave",
+  "linea",
+  "alerta-problema",
+  "alerta-problema-icono",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Es una ventana con nombre: el lector anuncia «Notificaciones».",
+  "Al abrirlo, lleva el foco al botón Cerrar; al cerrarlo, devuélvelo a la campana.",
+  "«Marcar como leídas» y «Cerrar» avisan con `sw-cambio`."
+ ],
+ "html": "<section class=\"sw-panel\" role=\"dialog\" aria-label=\"Notificaciones\"><div class=\"sw-panel__cabeza\"><div><h2>Notificaciones</h2><p>2 sin leer</p></div><button data-sw=\"cerrar\" type=\"button\" class=\"sw-boton-icono\" aria-label=\"Cerrar notificaciones\">[ícono cerrar 24px]</button></div><ul class=\"sw-notificaciones\"><li><span class=\"sw-notificaciones__icono problema\">[ícono problema 24px]</span><div><p><strong>No pudimos enviar tu sartén de 28 cm</strong><small>22 dic</small></p><p>Se agotó. Ya te devolvimos los 551 puntos.</p><button type=\"button\" class=\"sw-boton-texto\"><span>Elegir otro</span></button></div><span class=\"sw-notificaciones__punto\" role=\"img\" aria-label=\"Sin leer\"></span></li><li><span class=\"sw-notificaciones__icono\">[ícono listo 24px]</span><div><p><strong>Tus audífonos llegaron</strong><small>21 dic</small></p><p>Puedes pedir un cambio hasta el 24.</p></div><span class=\"sw-notificaciones__punto\" role=\"img\" aria-label=\"Sin leer\"></span></li><li><span class=\"sw-notificaciones__icono\">[ícono en-camino 24px]</span><div><p><strong>Tu cafetera va en camino</strong><small>18 dic</small></p><p>Te avisaremos cuando llegue.</p><button type=\"button\" class=\"sw-boton-texto\"><span>Seguir mi canje</span></button></div></li></ul><div class=\"sw-panel__pie\"><button type=\"button\" class=\"sw-boton-texto\"><span>Ver todas</span></button><button data-sw=\"leidas\" type=\"button\" class=\"sw-boton-texto\"><span>Marcar como leídas</span></button></div></section>"
+}

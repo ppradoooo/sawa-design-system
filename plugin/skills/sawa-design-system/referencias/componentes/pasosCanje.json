@@ -1,0 +1,47 @@
+{
+ "nombre": "Pasos del canje",
+ "grupo": "Canjes",
+ "funcion": "pasosCanje",
+ "resumen": "Muestra en qué va un canje.",
+ "pantallas": [
+  "Mis puntos"
+ ],
+ "usar": [
+  "Dentro de la tarjeta de un canje en proceso."
+ ],
+ "evitar": [
+  "En canjes terminados."
+ ],
+ "propiedades": {
+  "actual": {
+   "descripcion": "En qué paso va.",
+   "tipo": "opción",
+   "opciones": [
+    "Ingresado",
+    "Confirmado",
+    "En ruta",
+    "Entregado"
+   ],
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Hecho: Círculo azul y línea azul.",
+  "Actual: Círculo azul y nombre en negrita.",
+  "Pendiente: Círculo gris."
+ ],
+ "medidas": {
+  "Círculo": "26 px",
+  "Línea": "2 px",
+  "Letra": "Lato, 14 px"
+ },
+ "colores": [
+  "accion",
+  "texto",
+  "paso-pendiente"
+ ],
+ "accesibilidad": [
+  "Es una lista ordenada y marca el paso actual."
+ ],
+ "html": "<ol class=\"sw-canje-pasos\"><li class=\"hecho sigue\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Ingresado</li><li class=\"hecho sigue\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Confirmado</li><li class=\"hecho\" aria-current=\"step\"><span aria-hidden=\"true\">[ícono listo 16px]</span>En ruta</li><li class=\"\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Entregado</li></ol>"
+}

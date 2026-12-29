@@ -1,0 +1,53 @@
+{
+ "nombre": "Interruptor",
+ "grupo": "Base",
+ "funcion": "interruptor",
+ "resumen": "Enciende o apaga una preferencia al instante.",
+ "pantallas": [
+  "Mis datos"
+ ],
+ "usar": [
+  "Cuando el cambio se guarda de inmediato."
+ ],
+ "evitar": [
+  "Si la persona debe confirmar con un botón."
+ ],
+ "propiedades": {
+  "texto": {
+   "descripcion": "Qué se enciende o apaga.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "activo": {
+   "descripcion": "Si parte encendido.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "Encendido: Fondo azul, círculo a la derecha.",
+  "Apagado: Fondo gris, círculo a la izquierda.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Deshabilitado: Fondo gris y texto suave. No se puede tocar."
+ ],
+ "medidas": {
+  "Alto para tocar": "56 px",
+  "Interruptor": "48 x 28 px",
+  "Círculo": "24 px",
+  "Letra": "Lato, 16 px"
+ },
+ "colores": [
+  "accion",
+  "texto",
+  "superficie",
+  "paso-pendiente",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa `role=\"switch\"` y avisa si está encendido.",
+  "Al cambiar envía `sw-cambio` con verdadero o falso."
+ ],
+ "html": "<button type=\"button\" role=\"switch\" class=\"sw-interruptor\" aria-checked=\"true\" data-sw=\"interruptor\"><strong>Canjear con un toque</strong><span class=\"sw-interruptor__via\"><span></span></span></button>"
+}

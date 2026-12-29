@@ -1,0 +1,50 @@
+{
+ "nombre": "Barra celular",
+ "grupo": "Navegación",
+ "funcion": "barraCelular",
+ "resumen": "Lleva a las secciones en el celular.",
+ "pantallas": [
+  "Inicio",
+  "en celular"
+ ],
+ "usar": [
+  "Fija abajo, en todas las pantallas de celular."
+ ],
+ "evitar": [
+  "Más de cuatro opciones.",
+  "Usarla en computador."
+ ],
+ "propiedades": {
+  "seccion": {
+   "descripcion": "Sección activa: Inicio, Desafíos, Premios o Novedades.",
+   "tipo": "datos",
+   "forma": "{ activa }",
+   "porDefecto": "Inicio"
+  }
+ },
+ "estados": [
+  "Opción activa: Fondo blanco, texto azul en negrita.",
+  "Opción normal: Texto celeste sobre azul.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro."
+ ],
+ "medidas": {
+  "Tamaño": "358 x 68 px",
+  "Opción": "52 px de alto",
+  "Ícono": "24 px",
+  "Radio": "14 px",
+  "Letra": "Lato, 14 px"
+ },
+ "colores": [
+  "accion-texto",
+  "sobre-accion",
+  "texto",
+  "menu-celular",
+  "menu-celular-activo",
+  "menu-celular-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "La sección actual se marca con `aria-current`."
+ ],
+ "html": "<nav class=\"sw-barra-celular\" aria-label=\"Principal\"><button type=\"button\" aria-current=\"page\">[ícono inicio 24px]Inicio</button><button type=\"button\">[ícono desafios 24px]Desafíos</button><button type=\"button\">[ícono premios 24px]Premios</button><button type=\"button\">[ícono novedades 24px]Novedades</button></nav>"
+}

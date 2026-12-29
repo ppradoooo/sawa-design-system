@@ -1,0 +1,57 @@
+{
+ "nombre": "Escalera",
+ "grupo": "Ranking",
+ "funcion": "escalera",
+ "resumen": "Muestra de un vistazo el lugar de la persona en su equipo.",
+ "pantallas": [
+  "Inicio",
+  "Desafíos"
+ ],
+ "usar": [
+  "En grupos de hasta siete personas."
+ ],
+ "evitar": [
+  "Mostrarla si el cliente desactivó el ranking."
+ ],
+ "propiedades": {
+  "lugar": {
+   "descripcion": "Lugar de la persona.",
+   "tipo": "número",
+   "minimo": 1,
+   "maximo": 7,
+   "obligatoria": true
+  },
+  "total": {
+   "descripcion": "Personas en el grupo. Diseñada para siete.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "avance": {
+   "descripcion": "Porcentaje de la persona, para lectores de pantalla.",
+   "tipo": "número",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "En camino: La persona va más ancha y en azul.",
+  "Primer lugar: La persona queda al final, arriba."
+ ],
+ "medidas": {
+  "Alto total": "196 px",
+  "Primer escalón": "36 px; cada uno sube 16",
+  "Espacio": "8 px",
+  "Radio": "8 px, solo arriba",
+  "Letra": "Familjen Grotesk en negrita, 16 px; 24 en el propio"
+ },
+ "colores": [
+  "accion",
+  "sobre-accion",
+  "texto",
+  "celeste-suave",
+  "linea-base"
+ ],
+ "accesibilidad": [
+  "Se lee como una frase: «Vas 3.º de 7, con 83%»."
+ ],
+ "html": "<div class=\"sw-escalera\" role=\"img\" aria-label=\"Vas 3.º de 7, con 83%\"><div class=\"sw-escalera__lugar\"><span></span><b style=\"height:36px\">7.º</b></div><div class=\"sw-escalera__lugar\"><span></span><b style=\"height:52px\">6.º</b></div><div class=\"sw-escalera__lugar\"><span></span><b style=\"height:68px\">5.º</b></div><div class=\"sw-escalera__lugar\"><span></span><b style=\"height:84px\">4.º</b></div><div class=\"sw-escalera__lugar propio\"><span><strong>Tú</strong><svg class=\"sw-lugar\" width=\"20\" height=\"24\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#B4C6D8\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#D08E5B\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">3</text></svg></span><b style=\"height:100px\">3.º</b></div><div class=\"sw-escalera__lugar\"><span><svg class=\"sw-lugar\" width=\"20\" height=\"24\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#8DB7DB\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#BCC7D2\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">2</text></svg></span><b style=\"height:116px\">2.º</b></div><div class=\"sw-escalera__lugar\"><span><svg class=\"sw-lugar\" width=\"20\" height=\"24\" viewBox=\"0 0 30 36\" aria-hidden=\"true\"><path d=\"M8 20l-3 14 6-3 3 4 3-13zM22 20l3 14-6-3-3 4-3-13z\" fill=\"#C9774A\"/><circle cx=\"15\" cy=\"14\" r=\"13\" fill=\"#F2C14E\"/><circle cx=\"15\" cy=\"14\" r=\"9.5\" fill=\"none\" stroke=\"#FFFFFF\" stroke-opacity=\".6\" stroke-width=\"1.5\"/><text x=\"15\" y=\"19\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#12304F\">1</text></svg></span><b style=\"height:132px\">1.º</b></div></div>"
+}

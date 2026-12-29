@@ -1,0 +1,90 @@
+{
+ "nombre": "Área de texto",
+ "grupo": "Base",
+ "funcion": "areaTexto",
+ "resumen": "Pide una respuesta más larga.",
+ "pantallas": [
+  "Novedades",
+  "al enviar una idea"
+ ],
+ "usar": [
+  "Para comentarios, ideas o contar un problema."
+ ],
+ "evitar": [
+  "Para datos cortos: ahí va el campo de texto."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Une la etiqueta con el campo. Único en la página.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "etiqueta": {
+   "descripcion": "Nombre del dato, siempre visible.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "valor": {
+   "descripcion": "Lo ya escrito.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "ejemplo": {
+   "descripcion": "Ayuda dentro del campo.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "ayuda": {
+   "descripcion": "Explicación debajo del campo.",
+   "tipo": "texto",
+   "porDefecto": "sin ayuda"
+  },
+  "error": {
+   "descripcion": "Qué debe hacer la persona. Reemplaza a la ayuda.",
+   "tipo": "texto",
+   "porDefecto": "sin error"
+  },
+  "deshabilitado": {
+   "descripcion": "No se puede escribir.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "lineas": {
+   "descripcion": "Alto inicial en líneas.",
+   "tipo": "número",
+   "porDefecto": "2"
+  }
+ },
+ "estados": [
+  "Vacío: Muestra el ejemplo.",
+  "Escrito: Muestra lo que puso la persona.",
+  "Con el cursor encima: Borde azul.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Con ayuda: Texto suave debajo.",
+  "Error: Mensaje naranja en negrita debajo. El borde naranja es propuesta.",
+  "Deshabilitado: Fondo gris, sin borde."
+ ],
+ "medidas": {
+  "Alto": "2 líneas al partir",
+  "Relleno": "12 x 16 px",
+  "Radio": "8 px",
+  "Letra": "Lato, 16 px"
+ },
+ "colores": [
+  "texto",
+  "texto-suave",
+  "superficie",
+  "borde-campo",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco",
+  "error"
+ ],
+ "accesibilidad": [
+  "La etiqueta está unida al campo.",
+  "El error se lee en voz alta apenas aparece.",
+  "El error se entiende por el texto, no solo por el color.",
+  "La letra de 16 px evita que el iPhone acerque la pantalla al escribir."
+ ],
+ "html": "<div class=\"sw-campo\"><label for=\"idea\">Tu idea</label><textarea id=\"idea\" rows=\"2\" placeholder=\"Me gustaría…\"></textarea></div>"
+}

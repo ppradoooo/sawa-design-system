@@ -1,0 +1,83 @@
+{
+ "nombre": "Tarjeta de desafío",
+ "grupo": "Desafíos",
+ "funcion": "tarjetaDesafio",
+ "resumen": "Resume un desafío activo y lleva a su detalle.",
+ "pantallas": [
+  "Inicio"
+ ],
+ "usar": [
+  "Para los desafíos que no están en el banner."
+ ],
+ "evitar": [
+  "Mostrar solo un porcentaje: di cuánto lleva."
+ ],
+ "propiedades": {
+  "titulo": {
+   "descripcion": "Qué hay que lograr.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "puntos": {
+   "descripcion": "Puntos que suma.",
+   "tipo": "número",
+   "obligatoria": true
+  },
+  "datos": {
+   "descripcion": "Avance y plazo.",
+   "tipo": "datos",
+   "forma": "dos textos",
+   "obligatoria": true
+  },
+  "clientes": {
+   "descripcion": "Muestra puntos por cliente.",
+   "tipo": "datos",
+   "forma": "{ hechos, total }",
+   "porDefecto": "sin puntos"
+  },
+  "avance": {
+   "descripcion": "Muestra barra, de 0 a 100. Se usa si no hay clientes.",
+   "tipo": "número",
+   "porDefecto": "0"
+  },
+  "accion": {
+   "descripcion": "Texto del enlace.",
+   "tipo": "texto",
+   "porDefecto": "Cómo lograrlo"
+  },
+  "foto": {
+   "descripcion": "Foto con `url`.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "porDefecto": "sin foto"
+  }
+ },
+ "estados": [
+  "Normal: Borde de 1 px.",
+  "Con el cursor encima: Aparece una sombra.",
+  "Cumplido: Falta diseñarlo. (por hacer)"
+ ],
+ "medidas": {
+  "Alto mínimo": "168 px; 158 en celular",
+  "Foto": "190 px de ancho; 104 en celular",
+  "Relleno": "16 x 24 px; 16 en celular",
+  "Radio": "10 px",
+  "Título": "Familjen Grotesk en negrita, 20 px; 16 en celular"
+ },
+ "colores": [
+  "accion-texto",
+  "texto",
+  "texto-medio",
+  "naranja-claro",
+  "superficie",
+  "barra-pista",
+  "linea",
+  "borde-punto",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El avance está escrito, además del dibujo."
+ ],
+ "html": "<article class=\"sw-desafio\"><span class=\"sw-desafio__foto\"></span><div class=\"sw-desafio__texto\"><h3><span>Activa 2 clientes más</span><span>+250 <span class=\"sw-solo-web\">puntos</span><span class=\"sw-solo-celular\">pts</span></span></h3><div><span class=\"sw-clientes\" aria-hidden=\"true\"><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span></span><span></span></span><p><span>5 de 7 clientes</span><span>Quedan 11 días</span></p></div><button type=\"button\" class=\"sw-boton-texto sw-boton-texto--flecha\"><span>Cómo lograrlo</span>[ícono flecha-derecha 20px]</button></div></article>"
+}

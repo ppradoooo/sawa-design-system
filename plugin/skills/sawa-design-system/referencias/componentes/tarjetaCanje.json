@@ -1,0 +1,79 @@
+{
+ "nombre": "Tarjeta de canje",
+ "grupo": "Canjes",
+ "funcion": "tarjetaCanje",
+ "resumen": "Reúne todo lo que la persona necesita saber de un canje.",
+ "pantallas": [
+  "Mis puntos"
+ ],
+ "usar": [
+  "Una por canje, la más reciente primero."
+ ],
+ "evitar": [
+  "Humor cuando algo salió mal."
+ ],
+ "propiedades": {
+  "estado": {
+   "descripcion": "En proceso o Finalizado, con el motivo.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "titulo": {
+   "descripcion": "Qué pasó.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "texto": {
+   "descripcion": "Fechas y puntos.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "paso": {
+   "descripcion": "Muestra los pasos.",
+   "tipo": "opción",
+   "opciones": [
+    "Ingresado",
+    "Confirmado",
+    "En ruta",
+    "Entregado"
+   ],
+   "porDefecto": "sin pasos"
+  },
+  "destino": {
+   "descripcion": "Dónde llega.",
+   "tipo": "datos",
+   "forma": "{ nombre, direccion }",
+   "porDefecto": "sin destino"
+  },
+  "accion": {
+   "descripcion": "Texto del enlace.",
+   "tipo": "texto",
+   "porDefecto": "sin enlace"
+  }
+ },
+ "estados": [
+  "En proceso: Con pasos y destino.",
+  "Cancelado: Explica qué pasó y qué se devolvió.",
+  "Entregado: Permite avisar un problema."
+ ],
+ "medidas": {
+  "Relleno": "20 px; 8 abajo",
+  "Radio": "10 px",
+  "Título": "Familjen Grotesk, 16 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "texto",
+  "texto-suave",
+  "superficie",
+  "superficie-calida",
+  "paso-pendiente",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El estado está escrito, no depende del color."
+ ],
+ "html": "<article class=\"sw-canje\"><small>En proceso</small><h3>Tu cafetera va en camino</h3><p>Canjeada el 15 de diciembre por 590 puntos. Llega a más tardar el 24 de diciembre.</p><ol class=\"sw-canje-pasos\"><li class=\"hecho sigue\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Ingresado</li><li class=\"hecho sigue\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Confirmado</li><li class=\"hecho\" aria-current=\"step\"><span aria-hidden=\"true\">[ícono listo 16px]</span>En ruta</li><li class=\"\"><span aria-hidden=\"true\">[ícono listo 16px]</span>Entregado</li></ol><div class=\"sw-canje__destino\">[ícono direccion 24px]<span><small>Lo enviamos a Casa</small><strong>Av. Ejemplo 123, depto. 45, Santiago</strong></span></div><button type=\"button\" class=\"sw-boton-texto\"><span>Tengo un problema</span></button></article>"
+}

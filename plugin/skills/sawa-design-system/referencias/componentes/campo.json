@@ -1,0 +1,99 @@
+{
+ "nombre": "Campo de texto",
+ "grupo": "Base",
+ "funcion": "campo",
+ "resumen": "Pide un dato breve.",
+ "pantallas": [
+  "Dirección nueva",
+  "Entrar"
+ ],
+ "usar": [
+  "Con la etiqueta arriba, siempre a la vista.",
+  "Con el error escrito como acción: «Escribe la comuna»."
+ ],
+ "evitar": [
+  "Usar el ejemplo como etiqueta: desaparece al escribir.",
+  "«Campo inválido» o «Error»: no dicen qué hacer."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Une la etiqueta con el campo. Único en la página.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "etiqueta": {
+   "descripcion": "Nombre del dato, siempre visible.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "valor": {
+   "descripcion": "Lo ya escrito.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "ejemplo": {
+   "descripcion": "Ayuda dentro del campo.",
+   "tipo": "texto",
+   "porDefecto": "vacío"
+  },
+  "ayuda": {
+   "descripcion": "Explicación debajo del campo.",
+   "tipo": "texto",
+   "porDefecto": "sin ayuda"
+  },
+  "error": {
+   "descripcion": "Qué debe hacer la persona. Reemplaza a la ayuda.",
+   "tipo": "texto",
+   "porDefecto": "sin error"
+  },
+  "deshabilitado": {
+   "descripcion": "No se puede escribir.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "tipo": {
+   "descripcion": "Teclado que se abre en el celular.",
+   "tipo": "opción",
+   "opciones": [
+    "text",
+    "email",
+    "tel"
+   ],
+   "porDefecto": "text"
+  }
+ },
+ "estados": [
+  "Vacío: Muestra el ejemplo.",
+  "Escrito: Muestra lo que puso la persona.",
+  "Con el cursor encima: Borde azul.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Con ayuda: Texto suave debajo.",
+  "Error: Mensaje naranja en negrita debajo. El borde naranja es propuesta.",
+  "Deshabilitado: Fondo gris, sin borde."
+ ],
+ "medidas": {
+  "Alto": "52 px",
+  "Relleno lateral": "16 px",
+  "Radio": "8 px",
+  "Letra": "Lato, 16 px",
+  "Espacio con la etiqueta": "8 px",
+  "Error y ayuda": "14 px, a 8 px del campo"
+ },
+ "colores": [
+  "texto",
+  "texto-suave",
+  "superficie",
+  "borde-campo",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco",
+  "error"
+ ],
+ "accesibilidad": [
+  "La etiqueta está unida al campo.",
+  "El error se lee en voz alta apenas aparece.",
+  "El error se entiende por el texto, no solo por el color.",
+  "La letra de 16 px evita que el iPhone acerque la pantalla al escribir."
+ ],
+ "html": "<div class=\"sw-campo\"><label for=\"direccion\">Calle y número</label><input id=\"direccion\" type=\"text\" value=\"\" placeholder=\"Ej.: Av. Ejemplo 123\"></div>"
+}

@@ -1,0 +1,50 @@
+# Design system de Sawa
+
+Colores, letra, componentes y reglas de la plataforma de incentivos. Sirven para cualquier cliente.
+
+## Cómo está ordenado
+
+- **Fundamentos:** estados, color, personalización por cliente, letra, espacios, bordes, sombras, íconos, fotos, movimiento y textos.
+- **Componentes:** de Base a Ventanas. Cada uno tiene ejemplo, propiedades, código, cuándo usarlo, estados, variantes, medidas, colores y accesibilidad.
+- **Claro y oscuro:** se cambia arriba en cada componente, igual que el ancho web o celular.
+
+## Copiar el código
+
+1. Entra a un componente. Si quieres cambiar algo, abre **Modifica**.
+2. Baja a **Copia el código**: incluye tus cambios.
+3. Presiona **Copiar todo** para llevarte HTML y CSS juntos, o copia solo uno. Si tu proyecto usa TypeScript, cambia de opción.
+
+## Usarlo en un proyecto
+
+```ts
+import { iniciar, tarjetaProducto } from '@sawa/design-system';
+import '@sawa/design-system/estilos.css';
+
+iniciar(); // una vez, al cargar la página
+
+document.querySelector('#premios').innerHTML = tarjetaProducto({
+  nombre: 'Hervidor', categoria: 'Electrohogar', puntos: 368, nota: '4,5', avance: 100,
+  foto: { url: '/fotos/hervidor.webp' },
+});
+```
+
+**Letras:** instala `@fontsource/familjen-grotesk` y `@fontsource/lato`, o cárgalas desde Google Fonts.
+
+## Reglas para mantenerlo
+
+- **Colores y medidas:** se cambian en `src/tokens/tokens.json`. Luego corre `npm run tokens`.
+- **Modo oscuro:** pon `data-tema="oscuro"` en la etiqueta `html`.
+- **Celular:** los componentes cambian bajo 768 px de ancho.
+- **Eventos:** los controles avisan con `sw-cambio`. El valor viene en `event.detail`.
+- **Páginas:** cada componente se documenta en su ficha, dentro de `sitio/fichas`.
+
+## Adaptarlo a un cliente
+
+El cliente entrega dos colores, su logo y sus fotos. Pruébalos y copia el CSS en [Personalización por cliente](#/fundamentos/personalizacion-por-cliente).
+
+## Qué falta
+
+- **Diseñar:** desafío cumplido.
+- **Construir:** casillas del código, bienvenida, guía, simulador de venta, niveles, categorías con imagen, selector de color, asistente, formulario de dirección, reporte de un problema, concurso y confeti que cae.
+
+En cada componente, la tabla de estados dice qué está listo y qué falta.

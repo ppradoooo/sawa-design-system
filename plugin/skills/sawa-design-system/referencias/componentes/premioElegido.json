@@ -1,0 +1,86 @@
+{
+ "nombre": "Premio elegido",
+ "grupo": "Premios",
+ "funcion": "premioElegido",
+ "resumen": "Recuerda en Inicio los premios que la persona eligió.",
+ "pantallas": [
+  "Inicio"
+ ],
+ "usar": [
+  "Hasta dos, alternando durazno y celeste."
+ ],
+ "evitar": [
+  "Decir cuánto falta: di qué suma."
+ ],
+ "propiedades": {
+  "nombre": {
+   "descripcion": "Nombre del premio.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "avance": {
+   "descripcion": "De 0 a 100.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 100,
+   "obligatoria": true
+  },
+  "mensaje": {
+   "descripcion": "Lo que suma, en negrita.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "detalle": {
+   "descripcion": "Lo que logra.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "fondo": {
+   "descripcion": "Color tras la foto.",
+   "tipo": "opción",
+   "opciones": [
+    "durazno",
+    "celeste"
+   ],
+   "porDefecto": "durazno"
+  },
+  "foto": {
+   "descripcion": "Foto real del premio, nunca un dibujo. Con `recortada` se ve completo y con aire alrededor.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "obligatoria": true
+  },
+  "yaAlcanza": {
+   "descripcion": "Agrega el botón Canjear.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "En camino: Barra parcial.",
+  "Ya le alcanza: Aparece el botón Canjear debajo.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro."
+ ],
+ "medidas": {
+  "Foto": "138 px de alto",
+  "Radio": "10 px",
+  "Nombre": "Lato en negrita, 16 px",
+  "Barra": "8 px"
+ },
+ "colores": [
+  "accion",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "naranja-claro",
+  "barra-pista",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Toda la pieza es un botón que lleva al premio."
+ ],
+ "html": "<div class=\"sw-elegido\"><button type=\"button\" class=\"sw-elegido__ver\"><span class=\"sw-elegido__foto sw-elegido__foto--durazno\"><picture class=\"sw-foto sw-foto--recortada\"><img src=\"fotos/audifonos-recortada.webp\" alt=\"\"></picture></span><strong>Audífonos</strong><span class=\"sw-barra\" aria-hidden=\"true\"><span style=\"width:85%\"></span></span><b>Con 93 puntos más</b><span>lo logras. Tu desafío de venta suma 700</span></button></div>"
+}

@@ -1,0 +1,61 @@
+{
+ "nombre": "Selector de dos opciones",
+ "grupo": "Base",
+ "funcion": "segmentado",
+ "resumen": "Elige entre dos caminos que se excluyen.",
+ "pantallas": [
+  "Mis datos"
+ ],
+ "usar": [
+  "Con dos opciones cortas."
+ ],
+ "evitar": [
+  "Con tres opciones o más."
+ ],
+ "propiedades": {
+  "etiqueta": {
+   "descripcion": "Nombre del grupo para lectores de pantalla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "opciones": {
+   "descripcion": "Textos de cada opción.",
+   "tipo": "datos",
+   "forma": "lista de textos",
+   "obligatoria": true
+  },
+  "elegida": {
+   "descripcion": "Posición de la opción elegida, desde 0.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 1,
+   "porDefecto": "0"
+  }
+ },
+ "estados": [
+  "Elegida: Fondo de tarjeta y texto en negrita.",
+  "Sin elegir: Se puede tocar.",
+  "Con el cursor encima: Cambia el fondo o el color del texto.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Presionado: Un tono más fuerte que con el cursor encima.",
+  "Deshabilitado: Fondo gris y texto suave. No se puede tocar."
+ ],
+ "medidas": {
+  "Alto": "44 px, más 4 px de margen interior",
+  "Radio": "8 px",
+  "Letra": "Lato, 16 px; negrita en la elegida"
+ },
+ "colores": [
+  "texto",
+  "superficie",
+  "segmento-fondo",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Cada opción informa si está elegida con `aria-pressed`.",
+  "Al elegir se envía el evento `sw-cambio` con el texto de la opción."
+ ],
+ "html": "<div class=\"sw-segmentado\" role=\"group\" aria-label=\"Selector de dos opciones\" data-sw=\"elegir\"><button type=\"button\" aria-pressed=\"true\">WhatsApp</button><button type=\"button\" aria-pressed=\"false\">Correo</button></div>"
+}

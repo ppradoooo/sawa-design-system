@@ -1,0 +1,133 @@
+{
+ "nombre": "Premio agotado",
+ "grupo": "Ventanas",
+ "funcion": "premioAgotado",
+ "resumen": "Avisa que un premio se agotó justo al canjearlo y ofrece un camino.",
+ "pantallas": [
+  "Catálogo",
+  "Confirmar"
+ ],
+ "usar": [
+  "Al confirmar un canje, si el premio ya no está.",
+  "Siempre con una salida: otro premio, otro color o cómo ganar puntos.",
+  "Diciendo primero que sus puntos siguen ahí."
+ ],
+ "evitar": [
+  "Descontar los puntos.",
+  "Mostrar solo el problema, sin una alternativa.",
+  "Humor: es un problema."
+ ],
+ "propiedades": {
+  "id": {
+   "descripcion": "Único. Sirve para abrirla.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "titulo": {
+   "descripcion": "Qué se agotó.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "mensaje": {
+   "descripcion": "Que sus puntos siguen ahí.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "etiqueta": {
+   "descripcion": "Etiqueta sobre el título.",
+   "tipo": "texto",
+   "porDefecto": "Agotado"
+  },
+  "foto": {
+   "descripcion": "Foto con `url`.",
+   "tipo": "datos",
+   "forma": "{ url, recortada? }",
+   "porDefecto": "sin foto"
+  },
+  "alcanzan": {
+   "descripcion": "Otros premios que le alcanzan, hasta tres.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, puntos, foto }",
+   "porDefecto": "sin lista"
+  },
+  "cercano": {
+   "descripcion": "El más cercano, si no le alcanza ninguno.",
+   "tipo": "datos",
+   "forma": "{ nombre, avance, mensaje, foto }",
+   "porDefecto": "sin premio"
+  },
+  "varios": {
+   "descripcion": "Los premios del canje, si eran varios.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, puntos, foto, agotado }",
+   "porDefecto": "sin lista"
+  },
+  "colores": {
+   "descripcion": "Los colores, si se agotó solo uno.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, muestra, agotado }",
+   "porDefecto": "sin colores"
+  },
+  "accion": {
+   "descripcion": "Botón principal. Con «alcanzan» no hace falta.",
+   "tipo": "texto",
+   "porDefecto": "sin botón"
+  },
+  "aviso": {
+   "descripcion": "Pide un aviso para cuando vuelva.",
+   "tipo": "texto",
+   "porDefecto": "Avísame cuando vuelva"
+  },
+  "avisado": {
+   "descripcion": "Lo que dice después de pedirlo.",
+   "tipo": "texto",
+   "porDefecto": "Te avisaremos cuando vuelva"
+  },
+  "salida": {
+   "descripcion": "Enlace final.",
+   "tipo": "texto",
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "Le alcanzan otros: Hasta tres premios, cada uno lleva a confirmar.",
+  "No le alcanza otro: El más cercano, con su avance.",
+  "Uno de varios: Lo que sigue disponible y lo que se agotó.",
+  "Se agotó el color: Ofrece el otro color.",
+  "Aviso pedido: El botón queda en celeste con un visto bueno.",
+  "Enviando el canje: Falta diseñarlo. (por hacer)"
+ ],
+ "medidas": {
+  "Ancho": "460 px; todo el ancho en celular",
+  "Foto": "104 px; 88 en celular",
+  "Fila de premio": "76 px, con foto de 60",
+  "Radio": "14 px; 10 en las fotos",
+  "Título": "Familjen Grotesk en negrita, 24 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "accion-borde",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "superficie",
+  "superficie-suave",
+  "foto-producto",
+  "celeste-suave",
+  "barra-pista",
+  "linea",
+  "borde-control",
+  "inactivo-fondo",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa `dialog`: el teclado queda dentro y se cierra con Escape.",
+  "«Agotado» está escrito: no depende solo del gris.",
+  "«Avísame» dice si está activo y envía `sw-cambio`."
+ ],
+ "html": "<dialog class=\"sw-ventana sw-ventana--tarea sw-agotado\" id=\"v-agotado\" aria-labelledby=\"v-agotado-t\"><button type=\"button\" class=\"sw-boton-icono sw-agotado__cerrar\" data-sw=\"cerrar\" aria-label=\"Cerrar\">[ícono cerrar 24px]</button><span class=\"sw-agotado__foto sw-agotado--gris\"><picture class=\"sw-foto\"><img src=\"fotos/hervidor.webp\" alt=\"\"></picture></span><span class=\"sw-etiqueta sw-etiqueta--chica\">Agotado</span><h2 id=\"v-agotado-t\">Se agotó el hervidor</h2><p>Tus 547 puntos siguen contigo.</p><h3>Estos también te alcanzan</h3><ul><li><button type=\"button\" aria-label=\"Canjear Batería portátil por 315 puntos\"><span class=\"sw-agotado__mini\"><picture class=\"sw-foto\"><img src=\"fotos/bateria.webp\" alt=\"\"></picture></span><span><strong>Batería portátil</strong><small>315 puntos</small></span>[ícono adelante 20px]</button></li><li><button type=\"button\" aria-label=\"Canjear Cooler de 20 litros por 480 puntos\"><span class=\"sw-agotado__mini\"><picture class=\"sw-foto\"><img src=\"fotos/cooler.webp\" alt=\"\"></picture></span><span><strong>Cooler de 20 litros</strong><small>480 puntos</small></span>[ícono adelante 20px]</button></li></ul><button type=\"button\" class=\"sw-boton sw-boton--borde sw-boton--ancho sw-aviso\" data-sw=\"aviso\" aria-pressed=\"false\"><span>Avísame cuando vuelva</span><span>[ícono listo 20px]Te avisaremos por WhatsApp</span></button><button type=\"button\" class=\"sw-boton-texto\"><span>Ver los 2 que te alcanzan</span></button></dialog>"
+}

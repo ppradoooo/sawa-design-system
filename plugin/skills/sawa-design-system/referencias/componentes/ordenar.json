@@ -1,0 +1,54 @@
+{
+ "nombre": "Ordenar",
+ "grupo": "Base",
+ "funcion": "ordenar",
+ "resumen": "Cambia el orden de una lista.",
+ "pantallas": [
+  "Catálogo"
+ ],
+ "usar": [
+  "Cuando hay cuatro opciones o más y solo se elige una."
+ ],
+ "evitar": [
+  "Para dos o tres opciones: ahí van los filtros."
+ ],
+ "propiedades": {
+  "etiqueta": {
+   "descripcion": "Qué se está eligiendo.",
+   "tipo": "texto",
+   "obligatoria": true
+  },
+  "opciones": {
+   "descripcion": "Lista de opciones.",
+   "tipo": "datos",
+   "forma": "lista de textos",
+   "obligatoria": true
+  },
+  "elegida": {
+   "descripcion": "Posición de la opción elegida, desde 0.",
+   "tipo": "número",
+   "porDefecto": "0"
+  }
+ },
+ "estados": [
+  "Normal: Muestra la opción elegida.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.",
+  "Abierto: Usa la lista propia del equipo."
+ ],
+ "medidas": {
+  "Alto": "44 px",
+  "Radio": "8 px",
+  "Letra": "Lato, 16 px"
+ },
+ "colores": [
+  "texto",
+  "texto-suave",
+  "superficie",
+  "borde-control",
+  "foco"
+ ],
+ "accesibilidad": [
+  "Usa un `select` real: en celular abre el selector del teléfono."
+ ],
+ "html": "<label class=\"sw-ordenar\" data-sw=\"ordenar\"><span>Ordenar por</span><strong>Relevancia</strong>[ícono desplegar 20px]<select aria-label=\"Ordenar por\"><option selected>Relevancia</option><option>Menos puntos</option><option>Más puntos</option><option>Nombre A-Z</option><option>Nombre Z-A</option></select></label>"
+}

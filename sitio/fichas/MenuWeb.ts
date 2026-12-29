@@ -1,0 +1,81 @@
+import type { Ficha } from '../tipos';
+
+export default {
+  nombre: 'Menú web',
+  grupo: 'Navegación',
+  funcion: 'menuWeb',
+  resumen: 'Lleva a las secciones de la plataforma en computador.',
+  pantallas: ['Inicio', 'Menú abierto', 'en web'],
+  usar: ['En todas las pantallas web, a la izquierda.'],
+  evitar: ['Agregar secciones sin rediseñar el alto del menú.'],
+  propiedades: {
+    activa: {
+      descripcion: 'Sección en la que está la persona.',
+      tipo: 'opción',
+      opciones: ['Inicio', 'Desafíos', 'Premios', 'Novedades', 'Ayuda'],
+      porDefecto: 'Inicio',
+    },
+    abierto: { descripcion: 'Muestra los nombres al lado.', tipo: 'sí o no', porDefecto: 'no' },
+    sinLeer: { descripcion: 'Avisos sin leer.', tipo: 'número', porDefecto: '0' },
+    puntos: { descripcion: 'Saldo de la persona.', tipo: 'número', obligatoria: true },
+    puedeCanjear: { descripcion: 'Muestra «¡Ya puedes canjear!» al abrir.', tipo: 'sí o no', porDefecto: 'no' },
+    persona: { descripcion: 'Nombre completo.', tipo: 'texto', obligatoria: true },
+    iniciales: { descripcion: 'Dos letras.', tipo: 'texto', obligatoria: true },
+    cliente: { descripcion: 'Nombre del programa.', tipo: 'texto', obligatoria: true },
+    logo: { descripcion: 'Dirección del logo del cliente.', tipo: 'texto', porDefecto: 'espacio marcado' },
+    fondo: {
+      descripcion: 'Blanco, o el color principal del cliente.',
+      tipo: 'opción',
+      opciones: ['blanco', 'marca'],
+      porDefecto: 'blanco',
+    },
+  },
+  ejemplo: { nombre: 'Cerrado', datos: {
+    activa: 'Inicio',
+    abierto: false,
+    sinLeer: 2,
+    puntos: 547,
+    puedeCanjear: true,
+    persona: 'Camila Rojas',
+    iniciales: 'CR',
+    cliente: 'Nombre del cliente',
+  } },
+  variantes: [
+    { nombre: 'Abierto', datos: { abierto: true } },
+    { nombre: 'Con el color de la marca', datos: { fondo: 'marca' } },
+    { nombre: 'Con el color de la marca, abierto', datos: { fondo: 'marca', abierto: true } },
+  ],
+  estados: [
+    { nombre: 'Cerrado', detalle: '104 px de ancho, con el nombre bajo el ícono.', situacion: 'listo' },
+    { nombre: 'Abierto', detalle: '240 px, con el nombre al lado.', situacion: 'listo' },
+    { nombre: 'Opción activa', detalle: 'Fondo celeste, texto azul en negrita.', situacion: 'listo' },
+    {
+      nombre: 'Con el color de la marca',
+      detalle: 'Fondo del color principal y opción activa en blanco.',
+      situacion: 'listo',
+    },
+    {
+      nombre: 'Foco',
+      detalle: 'Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro.',
+      situacion: 'listo',
+    },
+    {
+      nombre: 'Con el cursor encima',
+      detalle: 'Fondo celeste; si está relleno, un azul más oscuro.',
+      situacion: 'listo',
+    },
+  ],
+  medidas: [
+    ['Ancho', '104 px; 240 abierto'],
+    ['Alto', '820 px'],
+    ['Opción', '64 px de alto'],
+    ['Ícono', '24 px'],
+    ['Radio', '14 px; 10 en la opción'],
+    ['Letra', 'Lato, 14 px; 16 abierto'],
+  ],
+  accesibilidad: [
+    'La sección actual se marca con `aria-current`.',
+    'El botón de abrir avisa si el menú está abierto.',
+    'Todas las letras miden 14 px o más.',
+  ],
+} satisfies Ficha;

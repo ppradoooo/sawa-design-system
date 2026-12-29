@@ -1,0 +1,50 @@
+import { Tabla } from '../bloques.jsx';
+import { Probador } from '../probador.jsx';
+
+# Personalización por cliente
+
+El cliente entrega **dos colores**, su logo y sus fotos. El sistema calcula el resto para que siempre se lea.
+
+<Probador />
+
+## Qué cambia
+
+<Tabla columnas={['Qué entrega', 'Dónde se nota']} filas={[
+  [<strong>Color principal</strong>, 'Botones, menú del celular y tu lugar en el ranking'],
+  [<strong>Color de acento</strong>, 'Enlaces, íconos, barras de avance, favoritos y símbolo de la medalla'],
+  [<strong>Fondo del menú web</strong>, 'Blanco, por defecto, o el color principal'],
+  [<strong>Logo, nombre y fotos</strong>, 'Menú, banners y premios'],
+]} />
+
+## Qué no cambia
+Fondos claros, textos, grises, letra, tamaños, bordes y alertas. Así cualquier cliente se ve ordenado.
+
+## Cómo decide el sistema
+
+<Tabla columnas={['Si el color…', 'El sistema…']} filas={[
+  ['Es muy claro', 'Pone texto oscuro encima y un borde al botón'],
+  ['No contrasta con texto blanco ni oscuro', 'Lo oscurece un poco, hasta que se lea'],
+  ['De acento es muy claro para enlaces o barras', 'Usa el principal o el azul oscuro del texto'],
+  ['Se ve poco en modo oscuro', 'Aclara enlaces, barras y bordes'],
+]} />
+
+El mínimo es 4,5 para textos y 3 para barras y bordes. Se probó con los 16,7 millones de colores que muestra una pantalla, y `npm run probar` lo repite con una muestra en cada cambio.
+
+**Se revisa a mano:** el texto sobre las fotos, porque depende de cada una.
+
+## Cómo se usa
+Copia el CSS de arriba, cárgalo después de `estilos.css` y pon el nombre del cliente en la página:
+
+```html
+<html data-cliente="nombre">
+```
+
+O deja que el sistema lo haga, con los dos colores:
+
+```ts
+import { aplicarMarca } from '@sawa/design-system';
+
+aplicarMarca('nombre', { principal: '#FFC400', acento: '#0F5C63' });
+```
+
+El menú web con el color de la marca se pide con `menuWeb({ fondo: 'marca' })`.

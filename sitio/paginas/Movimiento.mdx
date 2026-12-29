@@ -1,0 +1,18 @@
+import { Tabla } from '../bloques.jsx';
+
+# Movimiento
+
+Corre una vez y termina en una imagen quieta. Los problemas nunca llevan animación.
+
+<Tabla columnas={['Qué se mueve', 'Cómo', 'Duración']} filas={[
+  ['Barra de avance', 'Crece desde la izquierda', '1,1 s, con 0,35 s de espera'],
+  ['Foto del banner', 'Se aleja levemente', '1,4 s'],
+  ['Cifra o premio en una celebración', 'Aparece con un pequeño salto', '0,8 s, con 0,3 s de espera'],
+  ['Menú web', 'Se abre a lo ancho', '0,3 s'],
+  ['Carrusel', 'Cambia de banner', 'Cada 6 s; se detiene con el botón de pausa'],
+  ['Tarjeta', 'Aparece la sombra al pasar el cursor', '0,2 s'],
+]} />
+
+La curva es la misma para todo: `var(--sw-curva)`.
+
+Si la persona pidió menos movimiento en su equipo, se muestra solo la imagen final.

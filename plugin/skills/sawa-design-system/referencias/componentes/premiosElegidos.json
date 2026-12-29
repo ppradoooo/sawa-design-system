@@ -1,0 +1,68 @@
+{
+ "nombre": "Elegidos en Favoritos",
+ "grupo": "Premios",
+ "funcion": "premiosElegidos",
+ "resumen": "Administra los premios elegidos con un pin.",
+ "pantallas": [
+  "Favoritos",
+  "Favoritos sin premios elegidos"
+ ],
+ "usar": [
+  "En Favoritos, arriba de los guardados.",
+  "Cuando no hay ninguno, con un premio propuesto."
+ ],
+ "evitar": [
+  "Más de tres premios.",
+  "En el catálogo: ahí va la tarjeta de producto."
+ ],
+ "propiedades": {
+  "elegidos": {
+   "descripcion": "Los que eligió, hasta tres.",
+   "tipo": "datos",
+   "forma": "lista de { nombre, avance, mensaje, foto }",
+   "obligatoria": true
+  },
+  "propuesto": {
+   "descripcion": "Premio que se propone en el espacio libre. Sin él, y con al menos uno elegido, va «Agregar otro».",
+   "tipo": "datos",
+   "forma": "{ nombre, avance, mensaje, foto, pregunta, origen }",
+   "porDefecto": "sin propuesta"
+  }
+ },
+ "estados": [
+  "Elegido: Fondo celeste y pin relleno.",
+  "Propuesto: Borde cortado, foto atenuada y pin en línea.",
+  "Agregar otro: Botón con borde cortado, cuando hay uno o dos.",
+  "Espacio libre: Silueta gris. No se puede tocar.",
+  "Foco: Borde de 2 px separado 2 px, con el color foco. Se ve en claro y oscuro."
+ ],
+ "medidas": {
+  "Columnas": "3 en web, 2 en celular",
+  "Foto": "150 px; 112 en celular",
+  "Pin": "44 px, ícono de 24",
+  "Barra": "8 px, hasta 130 de ancho",
+  "Radio": "10 px"
+ },
+ "colores": [
+  "accion",
+  "accion-texto",
+  "sobre-accion",
+  "texto",
+  "texto-medio",
+  "texto-suave",
+  "naranja-claro",
+  "superficie",
+  "superficie-calida",
+  "celeste-suave",
+  "barra-pista",
+  "borde-control",
+  "inactivo-texto",
+  "foco"
+ ],
+ "accesibilidad": [
+  "El pin dice qué hace y con qué premio.",
+  "Al tocarlo envía `sw-cambio` con el premio y si se elige o se quita.",
+  "Las siluetas no se leen en voz alta."
+ ],
+ "html": "<section class=\"sw-elegidos\"><header><h2>Tus premios elegidos</h2><small>1 de 3</small></header><p>Los premios por los que vas. Se completan con tus puntos.</p><ul data-cantidad=\"1\"><li class=\"sw-fijado\"><picture class=\"sw-foto sw-foto--recortada\"><img src=\"fotos/audifonos-recortada.webp\" alt=\"\"></picture><strong>Audífonos</strong><span class=\"sw-barra sw-barra--sobre-color\" aria-hidden=\"true\"><span style=\"width:85%\"></span></span><span>Con 93 puntos más lo logras</span><button type=\"button\" class=\"sw-pin\" data-sw=\"pin\" data-premio=\"Audífonos\" aria-pressed=\"true\" aria-label=\"Quitar de mis premios elegidos: Audífonos\">[ícono pin 24px]</button></li><li class=\"sw-fijado--agregar\"><button type=\"button\" data-sw=\"agregar-premio\">[ícono agregar 32px]Agregar otro</button></li><li class=\"sw-fijado sw-fijado--vacio sw-fijado--web\" aria-hidden=\"true\"><b>[ícono premios 40px]</b><i></i><i></i><i></i></li></ul></section>"
+}

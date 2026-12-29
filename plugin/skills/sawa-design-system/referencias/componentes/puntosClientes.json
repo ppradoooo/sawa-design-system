@@ -1,0 +1,52 @@
+{
+ "nombre": "Avance por clientes",
+ "grupo": "Base",
+ "funcion": "puntosClientes",
+ "resumen": "Un punto por cliente: muestra cuántos van y cuántos quedan.",
+ "pantallas": [
+  "Inicio",
+  "Detalle de clientes"
+ ],
+ "usar": [
+  "Cuando el desafío se cuenta de a uno, hasta diez."
+ ],
+ "evitar": [
+  "Con más de diez: ahí va la barra."
+ ],
+ "propiedades": {
+  "hechos": {
+   "descripcion": "Clientes logrados.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 10,
+   "obligatoria": true
+  },
+  "total": {
+   "descripcion": "Clientes del desafío.",
+   "tipo": "número",
+   "minimo": 1,
+   "maximo": 10,
+   "obligatoria": true
+  }
+ },
+ "estados": [
+  "En camino: Algunos puntos llenos.",
+  "Completo: Todos llenos.",
+  "Sin avance: Todos vacíos."
+ ],
+ "medidas": {
+  "Punto": "18 px",
+  "Espacio": "8 px",
+  "Borde": "2 px"
+ },
+ "colores": [
+  "texto",
+  "naranja-claro",
+  "superficie",
+  "borde-punto"
+ ],
+ "accesibilidad": [
+  "Es decorativo: acompáñalo con «5 de 7 clientes»."
+ ],
+ "html": "<span class=\"sw-clientes\" aria-hidden=\"true\"><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span class=\"hecho\"></span><span></span><span></span></span>"
+}

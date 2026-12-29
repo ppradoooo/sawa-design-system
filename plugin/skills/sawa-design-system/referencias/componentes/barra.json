@@ -1,0 +1,69 @@
+{
+ "nombre": "Barra de avance",
+ "grupo": "Base",
+ "funcion": "barra",
+ "resumen": "Muestra cuánto se ha avanzado hacia un premio o desafío.",
+ "pantallas": [
+  "Inicio",
+  "Catálogo",
+  "Ranking",
+  "Detalle de venta"
+ ],
+ "usar": [
+  "Junto a un texto que diga el avance."
+ ],
+ "evitar": [
+  "Sola: un porcentaje sin explicación no se entiende."
+ ],
+ "propiedades": {
+  "avance": {
+   "descripcion": "De 0 a 100.",
+   "tipo": "número",
+   "minimo": 0,
+   "maximo": 100,
+   "obligatoria": true
+  },
+  "tamano": {
+   "descripcion": "Alto según el lugar.",
+   "tipo": "opción",
+   "opciones": [
+    "fina",
+    "normal",
+    "gruesa"
+   ],
+   "porDefecto": "normal"
+  },
+  "sobreColor": {
+   "descripcion": "Fondo blanco, para usar sobre una superficie de color.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  },
+  "otros": {
+   "descripcion": "Color de otras personas, en el ranking.",
+   "tipo": "sí o no",
+   "porDefecto": "no"
+  }
+ },
+ "estados": [
+  "En camino: Barra parcial.",
+  "Completa: Barra llena.",
+  "Sin avance: Solo el fondo."
+ ],
+ "medidas": {
+  "Fina": "6 px, en tarjetas y ranking",
+  "Normal": "8 px",
+  "Gruesa": "12 px, en el detalle",
+  "Movimiento": "Crece en 1,1 s al aparecer"
+ },
+ "colores": [
+  "texto",
+  "naranja-claro",
+  "superficie",
+  "barra-pista",
+  "barra-otros"
+ ],
+ "accesibilidad": [
+  "Es decorativa y los lectores de pantalla la saltan: el dato va en el texto."
+ ],
+ "html": "<span class=\"sw-barra\" aria-hidden=\"true\"><span style=\"width:85%\"></span></span>"
+}
